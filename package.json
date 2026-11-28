@@ -9,6 +9,6 @@
     "build": "node node_modules/@michelvhoward/templates/build.js"
   },
   "dependencies": {
-    "@michelvhoward/templates": "^3.9.0"
+    "@michelvhoward/templates": "^4.0.0"
   }
 }
