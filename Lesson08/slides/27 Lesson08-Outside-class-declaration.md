@@ -1,10 +1,10 @@
 ---
-title: "Outside class declaration"
+title: "Outside class implementation"
 template: two-column
 showFooter: false
 ---
 
-An out-of-class member definition repeats the template declaration and qualifies the member with `dyn_array<T>`:
+An out-of-class member implementation repeats the template declaration and qualifies the member with `dyn_array<T>`:
 
 <!-- column -->
 

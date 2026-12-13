@@ -1,13 +1,11 @@
 ---
-title: "Sum Templatesum"
+title: "Sum Template"
 template: two-column
-showFooter: false
+cppHeaders:
+  - assets/cpp-headers/headers.h
 ---
 
 This template uses `operator+` to combine all elements:
-
-<!-- column -->
-
 ```cpp
 template <class T>
 T sum(T* p, size_t size) {
@@ -17,7 +15,11 @@ T sum(T* p, size_t size) {
     }
     return total;
 }
+```
+<!-- column -->
 
+```cpp runnable using a function template
+#include "headers.h"
 int main() {
     int x[4]{1, 10, 2, 3};
     double y[5]{1.4, 2.5, 3.2, 5.6, 1.9};
@@ -33,9 +35,3 @@ int main() {
 
 The example produces `16` and `14.6`; the character sum is printed as a character, and the strings concatenate:
 
-```text
-16
-14.6
-
-horsedogturtlelionrhinoelephant
-```

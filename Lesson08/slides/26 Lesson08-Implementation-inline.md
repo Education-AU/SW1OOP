@@ -4,7 +4,7 @@ template: two-column
 showFooter: false
 ---
 
-Member functions defined inside the class are implicitly `inline`:
+We are allowed to inline member functions defined inside the class
 
 <!-- column -->
 

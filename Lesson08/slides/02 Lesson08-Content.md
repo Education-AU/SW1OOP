@@ -1,11 +1,8 @@
 ---
 title: "Content"
-template: two-column
-showFooter: false
+template: content
+
 ---
 
 - Template functions
-
-<!-- column -->
-
 - Template classes

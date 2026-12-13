@@ -2,13 +2,17 @@
 title: "Use Of overloadoverloads"
 template: two-column
 showFooter: false
+cppHeaders:
+  - assets/cpp-headers/headers.h
 ---
 
 The overloaded functions can then be called with arrays of each type.
 
 <!-- column -->
 
-```cpp
+```cpp runnable using overloaded functions
+#include "headers.h"
+#include <iostream>
 int main() {
     int a[]{2, 5, 8, 6, 3, 5, 89};
     auto res_1 = max(a, sizeof(a) / sizeof(int));
@@ -28,13 +32,4 @@ int main() {
 
     return 0;
 }
-```
-
-Output:
-
-```text
-89
-89
-z
-owl
 ```

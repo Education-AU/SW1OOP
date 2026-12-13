@@ -1,18 +1,11 @@
 ---
-title: "Outside class declaration"
+title: "Outside class implementation"
 template: two-column
-showFooter: false
 ---
 
-The remaining members can also be defined outside the class:
-
-<!-- column -->
+The remaining members can also be implemented outside the class:
 
 ```cpp
-template <typename T>
-dyn_array<T>::~dyn_array() {
-    delete[] array_;
-}
 
 template <typename T>
 void dyn_array<T>::push_back(T value) {
@@ -28,6 +21,15 @@ void dyn_array<T>::push_back(T value) {
     array_[head_++] = value;
 }
 
+```
+
+<!-- column -->
+
+```cpp
+template <typename T>
+dyn_array<T>::~dyn_array() {
+    delete[] array_;
+}
 template <typename T>
 std::string dyn_array<T>::to_string() const {
     std::stringstream res;

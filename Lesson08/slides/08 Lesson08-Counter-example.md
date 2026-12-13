@@ -1,7 +1,8 @@
 ---
 title: "Counter example"
 template: two-column
-showFooter: false
+cppHeaders:
+  - assets/cpp-headers/headers.h
 ---
 
 The template can also create a default value of its type:
@@ -13,7 +14,10 @@ template <typename T>
 T getDefaultValue() {
     return T{};
 }
+```
 
+```cpp runnable using a function template
+#include "headers.h"
 int main() {
     std::cout << getDefaultValue<int>() << "\n";
     std::cout << getDefaultValue<double>() << "\n";

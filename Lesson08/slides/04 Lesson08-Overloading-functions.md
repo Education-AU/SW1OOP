@@ -6,8 +6,6 @@ showFooter: false
 
 Four overloads perform the same search for different element types:
 
-<!-- column -->
-
 ```cpp
 int max(const int* p, size_t size) {
     const int* largest = p;
@@ -28,7 +26,10 @@ double max(const double* p, size_t size) {
     }
     return *largest;
 }
+```
+<!-- column -->
 
+```cpp
 char max(const char* p, size_t size) {
     const char* largest = p;
     for (size_t i = 0; i < size; ++i) {

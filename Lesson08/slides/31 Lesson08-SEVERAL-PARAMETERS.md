@@ -1,7 +1,6 @@
 ---
-title: "SEVERAL PARAMETERS"
+title: "Several Parameters"
 template: two-column
-showFooter: false
 ---
 
 Each template parameter controls the type of one member:

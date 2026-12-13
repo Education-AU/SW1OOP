@@ -1,7 +1,6 @@
 ---
 title: "Function templates"
 template: two-column
-showFooter: false
 ---
 
 Templates are blue-prints for functions (and later classes) that the compiler can use for generating specific typed functions(classes) from a type parameterized function(class).

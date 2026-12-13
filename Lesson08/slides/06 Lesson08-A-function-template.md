@@ -2,12 +2,11 @@
 title: "A function template"
 template: two-column
 showFooter: false
+cppHeaders:
+  - assets/cpp-headers/headers.h
 ---
 
 One function template replaces the four overloads:
-
-<!-- column -->
-
 ```cpp
 template <typename T>
 T max(const T* p, size_t size) {
@@ -20,10 +19,11 @@ T max(const T* p, size_t size) {
     return *largest;
 }
 ```
-
+<!-- column -->
 The same function template can be instantiated for each type:
 
-```cpp
+```cpp runnable using a function template
+#include "headers.h"
 int main() {
     int a[]{2, 5, 8, 6, 3, 5, 89};
     auto res_1 = max<int>(a, sizeof(a) / sizeof(int));
@@ -44,5 +44,3 @@ int main() {
     return 0;
 }
 ```
-
-The output is `89`, `89`, `z`, and `owl`.

@@ -1,7 +1,6 @@
 ---
-title: "Templates And operatorsSUM"
+title: "Templates And Operators"
 template: two-column
-showFooter: false
 ---
 
 - Operator overloading, which we have discussed is a significant part of using templates. Why ?

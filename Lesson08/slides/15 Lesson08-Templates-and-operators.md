@@ -1,12 +1,14 @@
 ---
-title: "Templates and operators"
+title: "Templates and other operators"
 template: two-column
 showFooter: false
 ---
 
-In many templates various operators are used and if this template is used on user defined types?
+As mentioned, in many templates various operators are used and if this template is used on user defined types then what?
 
-The `max` template uses `operator>`; a type used with it must provide that operation:
+The `max` template uses operator `>` 
+
+A type used with it must provide that operator:
 
 <!-- column -->
 
