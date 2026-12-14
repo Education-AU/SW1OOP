@@ -1,7 +1,6 @@
 ---
 title: "Combine with accumulate"
 template: two-column
-showFooter: false
 ---
 
 The transformed values can be aggregated with `std::accumulate`. Divide the sum by the number of values to calculate their mean.
@@ -10,19 +9,9 @@ The transformed values can be aggregated with `std::accumulate`. Divide the sum 
 
 ```cpp
 #include <algorithm>
-#include <cmath>
-#include <iostream>
+#include "headers.h"
 #include <list>
 #include <numeric>
-
-struct Vector {
-    double x;
-    double y;
-
-    double norm() const {
-        return std::sqrt(std::pow(x, 2) + std::pow(y, 2));
-    }
-};
 
 double norm(Vector vector) {
     return vector.norm();
@@ -39,10 +28,4 @@ int main() {
                    / static_cast<double>(norms.size());
     std::cout << average << '\n';
 }
-```
-
-Output:
-
-```text
-755.72
 ```

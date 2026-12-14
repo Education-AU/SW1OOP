@@ -1,7 +1,8 @@
 ---
-title: "Accumulate ALGORITHM"
+title: "Accumulate algorithm"
 template: two-column
-showFooter: false
+cppHeaders:
+  - assets/cpp-headers/headers.h
 ---
 
 - `std::accumulate` aggregates values from an iterator range.
@@ -10,11 +11,10 @@ showFooter: false
 
 <!-- column -->
 
-```cpp
+```cpp runnable accumulate algorithm example
+#include "headers.h"
 #include <deque>
-#include <iostream>
 #include <numeric>
-
 int main() {
     std::deque<int> numbers{1, 2, 3, 4, 5};
     auto result = std::accumulate(numbers.begin(), numbers.end(), 0);
@@ -22,8 +22,3 @@ int main() {
 }
 ```
 
-Output:
-
-```text
-15
-```

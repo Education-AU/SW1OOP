@@ -1,23 +1,21 @@
 ---
 title: "Erase in loop"
 template: two-column
-showFooter: false
+cppHeaders:
+  - assets/cpp-headers/headers.h
 ---
 
 Use a `while` loop to control the increment: `erase` returns the next valid iterator, so only increment when no element was erased.
 
+<br>
+
+`name.find("a") != std::string::npos` tests whether the name contains the substring `"a"`.
+
 <!-- column -->
 
-```cpp
-#include <iostream>
-#include <string>
+```cpp runnable erase in loop example
 #include <vector>
-
-struct Person {
-    int ssn;
-    std::string name;
-};
-
+#include "headers.h"
 int main() {
     std::vector<Person> people{
         {1, "John Doe"}, {2, "Jane Doe"}, {3, "June Doe"},
@@ -31,19 +29,8 @@ int main() {
             ++it;
         }
     }
-
     for (const auto& person : people) {
         std::cout << person.ssn << ' ' << person.name << '\n';
     }
 }
-```
-
-`name.find("a") != std::string::npos` tests whether the name contains the substring `"a"`.
-
-Output:
-
-```text
-Ssn:1 Name: John Doe
-Ssn:3 Name: June Doe
-Ssn:4 Name: Jennifer Doe
 ```

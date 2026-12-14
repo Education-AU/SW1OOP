@@ -1,23 +1,17 @@
 ---
 title: "Erase in loop"
 template: two-column
-showFooter: false
+cppHeaders:
+  - assets/cpp-headers/headers.h
 ---
 
 Assigning the iterator returned by `erase` avoids using the invalidated iterator, but a `for` loop still increments that returned iterator and skips the next element. If the erased element was last, incrementing the resulting `end()` iterator is undefined behavior.
 
 <!-- column -->
 
-```cpp
-#include <iostream>
-#include <string>
+```cpp runnable erase in loop example
+#include "headers.h"
 #include <vector>
-
-struct Person {
-    int ssn;
-    std::string name;
-};
-
 int main() {
     std::vector<Person> people{
         {1, "John Doe"}, {2, "Jane Doe"}, {3, "June Doe"},

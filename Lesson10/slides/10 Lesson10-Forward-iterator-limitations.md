@@ -1,7 +1,6 @@
 ---
 title: "Forward iterator limitations"
 template: two-column
-showFooter: false
 ---
 
 For a `std::forward_list`, iterators support comparisons with `end()` and move forward one element at a time using `++it`. They cannot move backwards, jump by an offset, or be ordered with `<`.

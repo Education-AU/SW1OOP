@@ -1,12 +1,9 @@
 ---
 title: "Transform"
 template: two-column
-showFooter: false
 ---
 
-We want to transform a list of 2D vectors
-
-To a list of the norms of the vectors
+We want to transform a list of 2D vectors to a list of the norms of the vectors
 
 <!-- column -->
 

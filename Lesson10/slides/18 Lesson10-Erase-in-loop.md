@@ -1,23 +1,17 @@
 ---
 title: "Erase in loop"
 template: two-column
-showFooter: false
+cppHeaders:
+  - assets/cpp-headers/headers.h
 ---
 
 Erasing a vector element invalidates the iterator at the erased position and all later iterators. Incrementing that invalid iterator is undefined behavior.
 
 <!-- column -->
 
-```cpp
-#include <iostream>
-#include <string>
+```cpp runnable erase in loop example
+#include "headers.h"
 #include <vector>
-
-struct Person {
-    int ssn;
-    std::string name;
-};
-
 int main() {
     std::vector<Person> people{
         {1, "John Doe"}, {2, "Jane Doe"}, {3, "June Doe"},

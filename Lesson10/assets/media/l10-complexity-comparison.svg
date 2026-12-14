@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="760" viewBox="0 0 1400 760" role="img" aria-labelledby="title desc">
+  <title id="title">Container complexity comparison</title>
+  <desc id="desc">Visual comparison of operation complexity for vector, list, deque, and map/set.</desc>
+
+  <defs>
+    <style>
+      .title { font-family: Arial, Helvetica, sans-serif; font-size: 34px; font-weight: 700; fill: #111827; }
+      .h { font-family: Arial, Helvetica, sans-serif; font-size: 25px; font-weight: 700; fill: #111827; text-anchor: middle; dominant-baseline: middle; }
+      .op { font-family: Arial, Helvetica, sans-serif; font-size: 23px; font-weight: 700; fill: #111827; dominant-baseline: middle; }
+      .v { font-family: Arial, Helvetica, sans-serif; font-size: 21px; fill: #111827; text-anchor: middle; dominant-baseline: middle; }
+      .grid { stroke: #cbd5e1; stroke-width: 2; }
+      .opCol { fill: #f8fafc; }
+      .c1 { fill: #e0f2fe; }
+      .c2 { fill: #dcfce7; }
+      .c3 { fill: #ede9fe; }
+      .c4 { fill: #fef3c7; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="1400" height="760" fill="#ffffff"/>
+  <text class="title" x="48" y="54">Complexity comparison (typical operations)</text>
+
+  <rect class="opCol" x="40" y="90" width="360" height="620"/>
+  <rect class="c1" x="400" y="90" width="245" height="620"/>
+  <rect class="c2" x="645" y="90" width="245" height="620"/>
+  <rect class="c3" x="890" y="90" width="245" height="620"/>
+  <rect class="c4" x="1135" y="90" width="225" height="620"/>
+
+  <line class="grid" x1="40" y1="170" x2="1360" y2="170"/>
+  <line class="grid" x1="40" y1="270" x2="1360" y2="270"/>
+  <line class="grid" x1="40" y1="370" x2="1360" y2="370"/>
+  <line class="grid" x1="40" y1="470" x2="1360" y2="470"/>
+  <line class="grid" x1="40" y1="570" x2="1360" y2="570"/>
+  <line class="grid" x1="40" y1="670" x2="1360" y2="670"/>
+
+  <line class="grid" x1="400" y1="90" x2="400" y2="710"/>
+  <line class="grid" x1="645" y1="90" x2="645" y2="710"/>
+  <line class="grid" x1="890" y1="90" x2="890" y2="710"/>
+  <line class="grid" x1="1135" y1="90" x2="1135" y2="710"/>
+  <line class="grid" x1="1360" y1="90" x2="1360" y2="710"/>
+  <line class="grid" x1="40" y1="90" x2="1360" y2="90"/>
+  <line class="grid" x1="40" y1="710" x2="1360" y2="710"/>
+  <line class="grid" x1="40" y1="90" x2="40" y2="710"/>
+
+  <text class="h" x="220" y="130">Operation</text>
+  <text class="h" x="522" y="130">vector</text>
+  <text class="h" x="767" y="130">list</text>
+  <text class="h" x="1012" y="130">deque</text>
+  <text class="h" x="1247" y="130">map / set</text>
+
+  <text class="op" x="58" y="220">Insert at end</text>
+  <text class="op" x="58" y="320">Insert at front</text>
+  <text class="op" x="58" y="420">Insert/erase in middle (known pos)</text>
+  <text class="op" x="58" y="520">Lookup</text>
+  <text class="op" x="58" y="620">Iterate all elements</text>
+
+  <text class="v" x="522" y="220">Amortized O(1)</text>
+  <text class="v" x="767" y="220">O(1)</text>
+  <text class="v" x="1012" y="220">O(1)</text>
+  <text class="v" x="1247" y="220">O(log n) by key</text>
+
+  <text class="v" x="522" y="320">O(n)</text>
+  <text class="v" x="767" y="320">O(1)</text>
+  <text class="v" x="1012" y="320">O(1)</text>
+  <text class="v" x="1247" y="320">O(log n) by key</text>
+
+  <text class="v" x="522" y="420">O(n)</text>
+  <text class="v" x="767" y="420">O(1) with iterator</text>
+  <text class="v" x="1012" y="420">O(n)</text>
+  <text class="v" x="1247" y="420">N/A (not positional)</text>
+
+  <text class="v" x="522" y="510">O(1) by index</text>
+  <text class="v" x="522" y="538">O(n) with find</text>
+  <text class="v" x="767" y="520">O(n) with find</text>
+  <text class="v" x="1012" y="510">O(1) by index</text>
+  <text class="v" x="1012" y="538">O(n) with find</text>
+  <text class="v" x="1247" y="520">O(log n) with find</text>
+
+  <text class="v" x="522" y="620">O(n)</text>
+  <text class="v" x="767" y="620">O(n)</text>
+  <text class="v" x="1012" y="620">O(n)</text>
+  <text class="v" x="1247" y="620">O(n)</text>
+</svg>

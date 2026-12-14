@@ -1,14 +1,13 @@
 ---
 title: "Forward_iterator example"
 template: two-column
-showFooter: false
 ---
 
 `std::forward_list` provides forward iterators: they can be incremented, but not decremented, advanced by an arbitrary offset, or ordered with `<`.
 
 <!-- column -->
 
-```cpp
+```cpp runnable forward iterator example
 #include <forward_list>
 #include <iostream>
 #include <string>
@@ -28,12 +27,4 @@ int main() {
         std::cout << it->ssn << ' ' << it->name << '\n';
     }
 }
-```
-
-Output:
-
-```text
-1 John Doe
-2 Jane Doe
-3 June Doe
 ```

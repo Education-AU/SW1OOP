@@ -1,29 +1,24 @@
 ---
 title: "Using class method in transform"
 template: two-column
-showFooter: false
+cppHeaders:
+  - assets/cpp-headers/headers.h
 ---
 
 `std::mem_fn` adapts a member function into a callable object, so it can be passed to `std::transform`.
 
+<br>
+
+The member function is invoked once for each vector; the mean norm is `755.72`.
+
 <!-- column -->
 
-```cpp
+```cpp runnable transform example
 #include <algorithm>
-#include <cmath>
 #include <functional>
-#include <iostream>
 #include <list>
 #include <numeric>
-
-struct Vector {
-    double x;
-    double y;
-
-    double norm() const {
-        return std::sqrt(std::pow(x, 2) + std::pow(y, 2));
-    }
-};
+#include "headers.h"
 
 int main() {
     std::list<Vector> vectors{
@@ -38,5 +33,3 @@ int main() {
     std::cout << average << '\n';
 }
 ```
-
-The member function is invoked once for each vector; the mean norm is `755.72`.

@@ -1,16 +1,16 @@
 ---
 title: "Const_iterator"
 template: two-column
-showFooter: false
 ---
 
 Iterators that can update have `const` counterparts. A `const_iterator` can read an element but cannot modify it.
 
 Use `auto` to avoid spelling out a long iterator type.
 
+Use `begin()` (or `auto it = people.begin()`) when modification is intended.
 <!-- column -->
 
-```cpp
+```cpp runnable const_iterator example
 #include <forward_list>
 #include <string>
 
@@ -32,4 +32,4 @@ int main() {
 }
 ```
 
-Use `begin()` (or `auto it = people.begin()`) when modification is intended.
+

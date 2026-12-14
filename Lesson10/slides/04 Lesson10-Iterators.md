@@ -1,7 +1,6 @@
 ---
 title: "Iterators"
 template: two-column
-showFooter: false
 ---
 
 Iterators are pointer-like objects that point to elements in a container. Containers provide methods for retrieving iterators.

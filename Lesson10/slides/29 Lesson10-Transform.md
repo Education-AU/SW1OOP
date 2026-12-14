@@ -1,7 +1,6 @@
 ---
 title: "Transform"
 template: two-column
-showFooter: false
 ---
 
 The `std::transform` algorithm converts each element in a range to a corresponding result.

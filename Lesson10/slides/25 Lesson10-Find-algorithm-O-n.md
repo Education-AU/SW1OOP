@@ -1,30 +1,24 @@
 ---
-title: "Find algorithm O(n)"
+title: "Find algorithm"
 template: two-column
-showFooter: false
+cppHeaders:
+  - assets/cpp-headers/headers.h
 ---
 
-`std::find` works with iterator ranges such as those from a `deque`, `vector`, or `list`. It checks elements sequentially, so its complexity is O(n).
+`std::find` works with iterator ranges such as those from a `deque`, `vector`, or `list`. It checks elements
+sequentially, so its complexity is O(n).
 
-It compares elements with `operator==`.
+It compares elements with `operator==` !!
 
+<br>
+
+Since equality compares only `ssn`, the first search finds the element with ID 1.
 <!-- column -->
 
-```cpp
+```cpp runnable find algorithm example
 #include <algorithm>
 #include <deque>
-#include <iostream>
-#include <string>
-
-struct Person {
-    int ssn;
-    std::string name;
-};
-
-bool operator==(const Person& left, const Person& right) {
-    return left.ssn == right.ssn;
-}
-
+#include "headers.h"
 int main() {
     std::deque<Person> people{
         {1, "John Doe"}, {2, "June Doe"}, {3, "Jeff Doe"}, {4, "Jane Doe"}
@@ -39,11 +33,5 @@ int main() {
 }
 ```
 
-Since equality compares only `ssn`, the first search finds the element with ID 1.
 
-Output:
 
-```text
-Ssn:1 Name:John Doe
-not found
-```

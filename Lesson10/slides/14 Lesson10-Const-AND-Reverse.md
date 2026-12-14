@@ -1,7 +1,6 @@
 ---
 title: "Const AND Reverse"
 template: two-column
-showFooter: false
 ---
 
 `crbegin()` and `crend()` provide read-only reverse iterators.

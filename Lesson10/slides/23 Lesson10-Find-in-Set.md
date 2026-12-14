@@ -1,27 +1,17 @@
 ---
 title: "Find in Set"
 template: two-column
-showFooter: false
+cppHeaders:
+  - assets/cpp-headers/headers.h
 ---
 
 `std::set::find` uses the set's ordering rule to locate a key. The name is irrelevant here because the comparison orders `Person` values by `ssn`.
 
 <!-- column -->
 
-```cpp
-#include <iostream>
+```cpp runnable find in set example
 #include <set>
-#include <string>
-
-struct Person {
-    int ssn;
-    std::string name;
-};
-
-bool operator<(const Person& left, const Person& right) {
-    return left.ssn < right.ssn;
-}
-
+#include "headers.h"
 int main() {
     std::set<Person> people{
         {1, "John Doe"}, {2, "Jane Doe"}, {3, "June Doe"},
@@ -35,11 +25,4 @@ int main() {
     }
     std::cout << (missing == people.end() ? "not found" : "found") << '\n';
 }
-```
-
-Output:
-
-```text
-Ssn:2 Name: Jane Doe
-not found
 ```

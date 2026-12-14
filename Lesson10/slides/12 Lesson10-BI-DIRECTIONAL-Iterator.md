@@ -1,23 +1,18 @@
 ---
-title: "BI-DIRECTIONAL Iterator"
+title: "Bi-Directional Iterator"
 template: two-column
-showFooter: false
+cppHeaders:
+  - assets/cpp-headers/headers.h
 ---
 
 Bidirectional iterators support both `++it` and `--it`. Here, the iterator steps back from the second element once, then continues forward.
 
 <!-- column -->
 
-```cpp
-#include <iostream>
+```cpp runnable bi-directional iterator example
+#include "headers.h"
 #include <list>
 #include <string>
-
-struct Person {
-    int ssn;
-    std::string name;
-};
-
 int main() {
     std::list<Person> people{
         {1, "John Doe"}, {2, "Jane Doe"}, {3, "June Doe"}
@@ -32,13 +27,4 @@ int main() {
         std::cout << it->ssn << ' ' << it->name << '\n';
     }
 }
-```
-
-Output:
-
-```text
-1 John Doe
-1 John Doe
-2 Jane Doe
-3 June Doe
 ```

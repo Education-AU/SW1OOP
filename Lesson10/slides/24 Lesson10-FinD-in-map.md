@@ -1,23 +1,17 @@
 ---
 title: "Find in map"
 template: two-column
-showFooter: false
+cppHeaders:
+  - assets/cpp-headers/headers.h
 ---
 
 `std::map::find` searches by key and returns an iterator to the key-value pair, or `end()` when the key is absent.
 
 <!-- column -->
 
-```cpp
-#include <iostream>
+```cpp runnable find in map example
 #include <map>
-#include <string>
-
-struct Person {
-    int ssn;
-    std::string name;
-};
-
+#include "headers.h"
 int main() {
     std::map<int, Person> people{
         {1, {1, "John Doe"}},
@@ -34,11 +28,4 @@ int main() {
     }
     std::cout << (missing == people.end() ? "not found" : "found") << '\n';
 }
-```
-
-Output:
-
-```text
-Ssn:2 Name:June Doe
-not found
 ```
