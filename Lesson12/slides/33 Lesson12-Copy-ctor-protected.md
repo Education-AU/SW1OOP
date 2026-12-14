@@ -1,7 +1,6 @@
 ---
 title: "Copy ctor protected"
 template: two-column
-showFooter: false
 ---
 
 If the copy constructor is protected
@@ -21,15 +20,10 @@ protected:
     shape(const shape&) = default;
 };
 
-class circle : public shape {
-public:
-    std::string type() const override { return "Circle"; }
-};
 
 void slicing_function(shape s) {
     std::cout << s.type() << "\n";
 }
-
 int main() {
     circle c;
     slicing_function(c); // Error: shape's copy constructor is protected.

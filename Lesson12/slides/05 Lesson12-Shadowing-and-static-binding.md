@@ -1,7 +1,8 @@
 ---
 title: "Shadowing and static binding"
 template: two-column
-showFooter: false
+cppHeaders:
+  - assets/cpp-headers/headers.h
 ---
 
 Parent type references and pointers can refer to child objects
@@ -10,7 +11,8 @@ The reference and pointer have the static type `account`, but both refer to the 
 
 <!-- column -->
 
-```cpp
+```cpp runnable shadowing and static binding example
+#include "headers.h"
 int main() {
     credit_account credit(1, 10);
 
@@ -24,10 +26,4 @@ int main() {
     std::cout << "Balance: " << acc_r.get_balance() << "\n";
     return 0;
 }
-```
-
-Output:
-
-```text
-Balance: 30
 ```

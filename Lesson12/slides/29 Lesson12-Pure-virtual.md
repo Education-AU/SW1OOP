@@ -1,9 +1,10 @@
 ---
 title: "Pure virtual"
 template: two-column
-showFooter: false
 ---
+Pure virtual methods are declared by assigning 0 to the method declaration. This means that the method has no implementation in the base class and must be overridden in derived classes.
 
+A class with at least one pure virtual function is considered an abstract class and cannot be instantiated.
 <!-- column -->
 
 ```cpp

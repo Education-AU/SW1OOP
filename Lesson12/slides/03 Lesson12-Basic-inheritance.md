@@ -1,7 +1,6 @@
 ---
 title: "Basic inheritance"
 template: two-column
-showFooter: false
 ---
 
 Children inherit protected and public data

@@ -1,7 +1,6 @@
 ---
 title: "Interfaces"
 template: two-column
-showFooter: false
 ---
 
 An interface-style class typically has:

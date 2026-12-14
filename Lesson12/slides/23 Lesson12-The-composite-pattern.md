@@ -1,7 +1,6 @@
 ---
 title: "The composite pattern"
 template: two-column
-showFooter: false
 ---
 
 There are still some issues with this pattern though.

@@ -1,14 +1,10 @@
 ---
 title: "The drawing class"
 template: two-column
-showFooter: false
 ---
 
 There is no destructor because this version stores non-owning pointers; the caller retains responsibility for each shape's lifetime.
-
-<!-- column -->
-
-```cpp
+``` cpp
 class drawing : public shape {
 public:
     explicit drawing(int id) : shape(id) {}
@@ -18,9 +14,17 @@ public:
         for (const shape* s : shapes_) {
             result += s->to_string() + "\n";
         }
-        return result;
+        return result;  
     }
+private:
+std::vector<shape*> shapes_;
+};
+```
 
+
+<!-- column -->
+
+```cpp
     double area() const override {
         double sum = 0;
         for (const shape* s : shapes_) {
@@ -28,7 +32,6 @@ public:
         }
         return sum;
     }
-
     double circumference() const override {
         double sum = 0;
         for (const shape* s : shapes_) {
@@ -36,12 +39,8 @@ public:
         }
         return sum;
     }
-
     void add(shape* item) {
         shapes_.push_back(item);
     }
 
-private:
-    std::vector<shape*> shapes_;
-};
 ```

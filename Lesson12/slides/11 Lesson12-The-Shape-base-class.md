@@ -1,7 +1,6 @@
 ---
 title: "The Shape base class"
 template: two-column
-showFooter: false
 ---
 
 - We imagine the general shape has some basic features
@@ -22,16 +21,13 @@ public:
     shape(const shape&) = default;
     virtual ~shape() = default;
     shape& operator=(const shape&) = default;
-
     virtual double area() const { return 0; }
     virtual double circumference() const { return 0; }
-
     virtual std::string to_string() const {
         return "Shape Id:" + std::to_string(id_)
             + " Area:" + std::to_string(area())
             + " Circumference:" + std::to_string(circumference());
     }
-
 private:
     int id_;
 };

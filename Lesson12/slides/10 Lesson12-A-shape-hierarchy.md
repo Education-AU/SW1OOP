@@ -1,7 +1,6 @@
 ---
 title: "A shape hierarchy"
 template: two-column
-showFooter: false
 ---
 
 Imagine a drawing program that can draw simple shapes

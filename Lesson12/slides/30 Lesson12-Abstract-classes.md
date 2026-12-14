@@ -1,7 +1,6 @@
 ---
 title: "Abstract classes"
 template: two-column
-showFooter: false
 ---
 
 If a class has any pure virtual method, it is abstract and cannot be instantiated.
