@@ -1,7 +1,6 @@
 ---
 title: "Initialization"
 template: default
-showFooter: false
 ---
 
 Containers can be created empty:

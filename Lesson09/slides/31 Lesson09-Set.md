@@ -1,7 +1,6 @@
 ---
 title: "Set"
 template: default
-showFooter: false
 ---
 
 `std::set` stores unique keys in sorted order. Uniqueness is defined by the set's comparison—not necessarily by `operator==`.

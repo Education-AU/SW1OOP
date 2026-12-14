@@ -1,10 +1,13 @@
 ---
 title: "Front, back, pop"
-template: default
-showFooter: false
+template: two-column
 ---
 
 `front()` and `back()` access the first and last elements. The `pop` operations remove elements; they do not return them.
+
+These access and removal operations require the relevant container end to be non-empty.
+
+<!-- column -->
 
 ```cpp
 std::cout << people.back();
@@ -22,4 +25,4 @@ guests.pop_back();
 guests.pop_front();
 ```
 
-These access and removal operations require the relevant container end to be non-empty.
+

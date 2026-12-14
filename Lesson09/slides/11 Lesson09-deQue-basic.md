@@ -1,7 +1,6 @@
 ---
-title: "Deque (basic)"
+title: "Deque Basics"
 template: default
-showFooter: false
 ---
 
 `std::deque` (pronounced “deck”) is a double-ended sequence. Unlike `std::vector`, it does not store all elements in one contiguous block; common implementations use multiple blocks managed by an internal structure.

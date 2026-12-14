@@ -1,7 +1,6 @@
 ---
 title: "Set"
 template: default
-showFooter: false
 ---
 
 Important characteristics of `std::set`:

@@ -1,0 +1,5 @@
+Extracted text from Lesson 09 slide 06 list figure:
+- data 1
+- data 2
+- ...
+- data n

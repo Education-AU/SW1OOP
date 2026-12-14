@@ -1,7 +1,6 @@
 ---
 title: "Initialization"
 template: default
-showFooter: false
 ---
 
 Constructing a container with an initial element count creates that many elements. The element type must be default-insertable for this form; `Person` in the previous example has no default constructor, so `std::vector<Person> people(2)` is ill-formed.

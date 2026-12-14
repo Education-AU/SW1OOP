@@ -1,7 +1,6 @@
 ---
 title: "Stack"
 template: default
-showFooter: false
 ---
 
 `std::stack` is a container adapter that uses `std::deque` by default. It provides last-in, first-out (LIFO) behavior:

@@ -1,10 +1,14 @@
 ---
 title: "Queue"
 template: default
-showFooter: false
+cppHeaders:
+  - assets/cpp-headers/headers.h
 ---
 
-```cpp
+```cpp runnable queue example
+#include "headers.h"
+#include <queue>
+int main() {
 std::queue<Person> people;
 people.push(Person(1, "John Doe"));
 people.emplace(2, "Jane Doe");
@@ -15,12 +19,5 @@ people.pop();
 std::cout << people.front() << '\n'; // Jane Doe
 people.pop();
 std::cout << people.front() << '\n'; // June Doe
-```
-
-Output:
-
-```text
-ssn: 1 Name: John Doe
-ssn: 2 Name: Jane Doe
-ssn: 3 Name: June Doe
+}
 ```

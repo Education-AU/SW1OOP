@@ -1,13 +1,18 @@
 ---
-title: "Sequential containers"
-template: default
-showFooter: false
+title: "Sequential Containers"
+template: two-column
 ---
 
-Sequential containers preserve a sequence of elements. Their iteration order follows the order in which the elements occur in the container; this is usually insertion order, though operations such as sorting or inserting at the front can change it.
+Sequential containers are ordered containers: they always maintain a well-defined element sequence, and iteration follows that current sequence. 
 
-Examples include `std::vector`, `std::list`, and `std::deque`.
+The sequence changes only when code explicitly changes element positions (for example, insert/erase at a position, `sort`, `splice`, or `reverse`).
 
-The diagram illustrates elements arranged in a sequence, labeled `data 1`, `data 2`, …, `data n`:
+<img src="assets/media/l09-image11-list-figure.svg" alt="Diagram showing elements arranged in sequential order" style="display:block;width:100%;max-height:140px;object-fit:contain;object-position:top;">
 
-<img src="assets/media/l09-image11.png" alt="Diagram showing elements arranged in sequential order" style="display:block;width:100%;max-height:220px;object-fit:contain;object-position:top;">
+
+<!-- column -->
+Examples of sequential containers: 
+
+1. `std::vector`
+2. `std::list`
+3. `std::deque`

@@ -1,7 +1,6 @@
 ---
 title: "Associative container examples"
 template: default
-showFooter: false
 ---
 
 Examples of ordered associative containers:

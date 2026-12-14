@@ -1,7 +1,6 @@
 ---
 title: "Random access"
 template: default
-showFooter: false
 ---
 
 `std::vector` and `std::deque` support constant-time indexed access with `operator[]` or the bounds-checked `at()`:

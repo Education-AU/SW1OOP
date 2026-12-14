@@ -1,15 +1,17 @@
 ---
 title: "Map"
 template: default
-showFooter: false
 ---
 
-`std::map::operator[]` uses the key to find an entry. If the key is absent, it inserts a value-initialized mapped object and returns a reference to it; assignment then replaces that value.
+`std::map::operator[]` is primarily for insert/update, not read-only lookup. If the key is absent, it inserts a default-constructed mapped value and returns a reference to it.
 
 ```cpp
 people[12] = Person{12, "Jack Doe"};
 ```
 
-For a map whose mapped type is `Person`, this operation requires `Person` to be default-insertable, because the key might not already exist. It does not insert a `std::pair` supplied by the caller.
+For `std::map<int, Person>`, `operator[]` requires `Person` to be default-constructible when the key is missing.
 
-When default construction is unavailable, use `try_emplace` or `insert_or_assign` instead.
+For lookup, prefer:
+
+1. `contains(key)` to check whether the key exists.
+2. `at(key)` to access an existing value (throws `std::out_of_range` if missing).

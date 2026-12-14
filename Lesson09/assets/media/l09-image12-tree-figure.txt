@@ -1,0 +1,7 @@
+Extracted text from Lesson 09 slide 07 figure:
+- (6, d)
+- (4, x)
+- (9, c)
+- (2, z)
+- (5, s)
+- (7, a)

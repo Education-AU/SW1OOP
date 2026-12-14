@@ -1,7 +1,9 @@
 ---
 title: "Priority queue"
-template: default
-showFooter: false
+template: two-column
+cppHeaders:
+  - assets/cpp-headers/headers.h
+
 ---
 
 For example, define `Person` ordering by name:
@@ -16,11 +18,20 @@ class Person {
 ```
 
 With the default comparator, the lexicographically greatest name has the highest priority.
+<!-- column -->
 
-For the names John Doe, Jane Doe, and June Doe, the output order is:
-
-```text
-ssn: 3 Name: June Doe
-ssn: 1 Name: John Doe
-ssn: 2 Name: Jane Doe
+```cpp runnable priority queue example
+#include "headers.h"
+#include <queue>
+int main() {
+    std::priority_queue<Person> people;
+    people.push(Person(1, "John Doe"));
+    people.emplace(2, "Jane Doe");
+    people.push(Person(3, "June Doe"));
+    std::cout << people.top() << '\n'; // June Doe
+    people.pop();
+    std::cout << people.top() << '\n'; // John Doe
+    people.pop();
+    std::cout << people.top() << '\n'; // Jane Doe
+}
 ```

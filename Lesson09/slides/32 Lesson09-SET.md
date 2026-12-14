@@ -1,7 +1,6 @@
 ---
 title: "Set comparison requirements"
 template: default
-showFooter: false
 ---
 
 An ordered associative container's comparator must induce a **strict weak ordering**. For a comparison written as `<`, it must be:

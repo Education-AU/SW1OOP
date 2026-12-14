@@ -1,7 +1,6 @@
 ---
 title: "Priority queue"
 template: default
-showFooter: false
 ---
 
 The default `std::priority_queue` uses `std::vector` as its underlying container.

@@ -1,0 +1,10 @@
+Extracted text from Lesson 09 slide 12 doubly linked list figure:
+- Head
+- Tail
+- Next
+- Prev
+- NULL
+- A
+- B
+- C
+- D

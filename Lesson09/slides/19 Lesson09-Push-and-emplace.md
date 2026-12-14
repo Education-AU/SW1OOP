@@ -1,11 +1,10 @@
 ---
 title: "Push and emplace"
-template: default
-showFooter: false
+template: two-column
 ---
 
-The sequence containers provide operations to add elements at their ends. `emplace` constructs an element in place from constructor arguments; `push` adds an existing value.
-
+The sequence containers provide operations to add elements at their ends. `emplace` constructs an element in place from constructor arguments; `push` adds an existing and this might be by copy depending on use.
+<!-- column -->
 ```cpp
 std::vector<Person> people;
 std::deque<Person> visitors;

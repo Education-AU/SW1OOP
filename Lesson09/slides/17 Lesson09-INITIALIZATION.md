@@ -1,7 +1,6 @@
 ---
 title: "Initialization"
-template: default
-showFooter: false
+template: two-column
 ---
 
 Containers can also be constructed with a count and a repeated initial value:
@@ -13,7 +12,7 @@ std::list<float> measurements(3, 9.8f);
 ```
 
 Each container begins with three copies of its supplied value. The vector version does not require `Person` to have a default constructor.
-
+<!-- column -->
 The example prints:
 
 ```text

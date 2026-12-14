@@ -1,7 +1,6 @@
 ---
 title: "Map"
 template: default
-showFooter: false
 ---
 
 Important characteristics of `std::map`:

@@ -1,7 +1,6 @@
 ---
 title: "Adapters"
 template: default
-showFooter: false
 ---
 
 Container adapters build specialized interfaces on top of existing containers:

@@ -1,12 +1,16 @@
 ---
 title: "Map"
 template: default
-showFooter: false
+cppHeaders:
+  - assets/cpp-headers/headers.h
+
 ---
 
 If a key is absent, `map.at(key)` throws `std::out_of_range`:
 
-```cpp
+```cpp runnable map example
+#include "headers.h"
+#include <map>
 int main() {
     std::map<int, Person> people;
     people.emplace(1, Person(1, "John Doe"));
@@ -19,12 +23,3 @@ int main() {
     }
 }
 ```
-
-The example output is:
-
-```text
-ssn: 2 Name: Jane Doe
-Exception: map::at
-```
-
-The exact text returned by `what()` is implementation-dependent.

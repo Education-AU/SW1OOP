@@ -1,7 +1,6 @@
 ---
 title: "Associative containers"
 template: default
-showFooter: false
 ---
 
 Associative containers are key-based containers. Ordered associative containers organize their keys by comparison; unordered associative containers use hashing. This lesson focuses on the ordered containers.

@@ -1,7 +1,6 @@
 ---
 title: "Containers and adapters"
 template: default
-showFooter: false
 ---
 
 **Basic containers** provide their own storage and operations. Examples include `std::vector`, `std::list`, `std::deque`, `std::set`, and `std::map`.

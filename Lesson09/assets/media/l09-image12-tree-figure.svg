@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1043" height="300" viewBox="0 0 1043 300" role="img" aria-labelledby="title desc">
+  <title id="title">Ordered associative container tree</title>
+  <desc id="desc">A binary-tree style diagram with nodes (6, d), (4, x), (9, c), (2, z), (5, s), and (7, a).</desc>
+
+  <defs>
+    <style>
+      .edge { stroke: #6b7280; stroke-width: 3; }
+      .node { fill: #ffffff; stroke: #374151; stroke-width: 2; }
+      .txt { font-family: Arial, Helvetica, sans-serif; font-size: 24px; fill: #111827; text-anchor: middle; dominant-baseline: middle; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="1043" height="300" fill="#ffffff"/>
+
+  <line class="edge" x1="522" y1="70" x2="362" y2="135"/>
+  <line class="edge" x1="522" y1="70" x2="682" y2="135"/>
+  <line class="edge" x1="362" y1="150" x2="252" y2="215"/>
+  <line class="edge" x1="362" y1="150" x2="472" y2="215"/>
+  <line class="edge" x1="682" y1="150" x2="622" y2="215"/>
+
+  <ellipse class="node" cx="522" cy="55" rx="72" ry="28"/>
+  <ellipse class="node" cx="362" cy="150" rx="72" ry="28"/>
+  <ellipse class="node" cx="682" cy="150" rx="72" ry="28"/>
+  <ellipse class="node" cx="252" cy="245" rx="72" ry="28"/>
+  <ellipse class="node" cx="472" cy="245" rx="72" ry="28"/>
+  <ellipse class="node" cx="622" cy="245" rx="72" ry="28"/>
+
+  <text class="txt" x="522" y="55">(6, d)</text>
+  <text class="txt" x="362" y="150">(4, x)</text>
+  <text class="txt" x="682" y="150">(9, c)</text>
+  <text class="txt" x="252" y="245">(2, z)</text>
+  <text class="txt" x="472" y="245">(5, s)</text>
+  <text class="txt" x="622" y="245">(7, a)</text>
+</svg>

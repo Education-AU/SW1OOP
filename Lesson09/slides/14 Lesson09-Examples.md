@@ -1,7 +1,6 @@
 ---
 title: "Examples"
 template: default
-showFooter: false
 ---
 
 Several examples in this lesson use a small `Person` type and stream output:
@@ -13,8 +12,8 @@ Several examples in this lesson use a small `Person` type and stream output:
 
 class Person {
 public:
-    Person(int ssn, std::string name)
-        : ssn_(ssn), name_(std::move(name)) {}
+    Person(int ssn, const std::string& name)
+        : ssn_(ssn), name_(name) {}
 
     friend std::ostream& operator<<(std::ostream& os, const Person& person) {
         return os << "ssn: " << person.ssn_ << " Name: " << person.name_;

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1043" height="220" viewBox="0 0 1043 220" role="img" aria-labelledby="title desc">
+  <title id="title">Sequential container list figure</title>
+  <desc id="desc">Boxes labeled data 1, data 2, ellipsis, and data n connected left to right with arrows.</desc>
+
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="8" refX="10" refY="4" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L12,4 L0,8 Z" fill="#6b7280"/>
+    </marker>
+    <style>
+      .box { fill: #ffffff; stroke: #4b5563; stroke-width: 2; rx: 10; ry: 10; }
+      .txt { font-family: Arial, Helvetica, sans-serif; font-size: 30px; fill: #111827; text-anchor: middle; dominant-baseline: middle; }
+      .dots { font-size: 40px; }
+      .link { stroke: #6b7280; stroke-width: 3; fill: none; marker-end: url(#arrow); }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="1043" height="220" fill="#ffffff"/>
+
+  <rect class="box" x="30" y="55" width="200" height="110"/>
+  <rect class="box" x="280" y="55" width="200" height="110"/>
+  <rect class="box" x="530" y="55" width="120" height="110"/>
+  <rect class="box" x="700" y="55" width="200" height="110"/>
+
+  <text class="txt" x="130" y="110">data 1</text>
+  <text class="txt" x="380" y="110">data 2</text>
+  <text class="txt dots" x="590" y="110">…</text>
+  <text class="txt" x="800" y="110">data n</text>
+
+  <line class="link" x1="230" y1="110" x2="270" y2="110"/>
+  <line class="link" x1="480" y1="110" x2="520" y2="110"/>
+  <line class="link" x1="650" y1="110" x2="690" y2="110"/>
+</svg>
