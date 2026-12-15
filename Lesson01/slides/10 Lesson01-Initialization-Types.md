@@ -22,4 +22,5 @@ double value = 8.9;
 int n{value};  // error: narrowing
 ```
 
-Parentheses and braces can select different constructors, so choose deliberately.
+Parentheses and braces **can** select different constructors, so choose deliberately.
+

@@ -25,4 +25,6 @@ for (const auto& value : values) {
 }
 ```
 
-Use `auto&` when you intend to modify the elements.
+Use `auto&` when you intend to modify the elements or avoid copy.
+
+We haven't talked about references yet, but they are a way to refer to an existing object without copying it. The `&` in the loop variable type means that `value` is a reference to the element in the container, rather than a copy of it.
