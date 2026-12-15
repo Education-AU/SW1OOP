@@ -16,4 +16,4 @@ template: two-column
 - **Debugging**
   - Why use a debugger?
   - Breakpoints, stepping, and inspection in CLion
-  - [Learn C++: debugging](https://www.learncpp.com/cpp-tutorial/syntax-and-semantic-errors/)
+  - [Learn C++: using an integrated debugger (stepping)](https://www.learncpp.com/cpp-tutorial/using-an-integrated-debugger-stepping/)

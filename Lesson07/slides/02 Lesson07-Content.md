@@ -14,4 +14,7 @@ template: two-column
 - Further binary operators
 - The unary operators
 - Limitations of overload.
-- https://www.learncpp.com/ sections 21.1-21.12
+- [Introduction to operator overloading](https://www.learncpp.com/cpp-tutorial/introduction-to-operator-overloading/)
+- [Overloading arithmetic operators (friend functions)](https://www.learncpp.com/cpp-tutorial/overloading-the-arithmetic-operators-using-friend-functions/)
+- [Overloading operators (member functions)](https://www.learncpp.com/cpp-tutorial/overloading-operators-using-member-functions/)
+- [Overloading unary operators](https://www.learncpp.com/cpp-tutorial/overloading-unary-operators/)

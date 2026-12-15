@@ -6,15 +6,18 @@ template: two-column
 - **Pointers revisited**
   - Addresses, dereferencing, arrays, and pointer arithmetic
   - Dangling and null pointers
-  - [Learn C++](https://www.learncpp.com/): Chapters 12.7 and 12.8
+  - [Introduction to pointers](https://www.learncpp.com/cpp-tutorial/introduction-to-pointers/)
+  - [Null pointers](https://www.learncpp.com/cpp-tutorial/null-pointers/)
+  - [Pointer arithmetic and subscripting](https://www.learncpp.com/cpp-tutorial/pointer-arithmetic-and-subscripting/)
 - **Pointers and `const`**
-  - [Learn C++](https://www.learncpp.com/): Chapter 12.9
+  - [Pointers and `const`](https://www.learncpp.com/cpp-tutorial/pointers-and-const/)
 
 <!-- column -->
 
 - **Pointers in functions**
-  - [Learn C++](https://www.learncpp.com/): Chapters 12.10-12.13
+  - [Pass by address](https://www.learncpp.com/cpp-tutorial/pass-by-address/)
+  - [Pass by address, part 2](https://www.learncpp.com/cpp-tutorial/pass-by-address-part-2/)
 - **Lvalue references**
-  - [Learn C++](https://www.learncpp.com/): Chapter 12.3
+  - [Lvalue references](https://www.learncpp.com/cpp-tutorial/lvalue-references/)
 - **Const objects and methods**
-  - [Learn C++](https://www.learncpp.com/): Chapter 14.4
+  - [Const class objects and const member functions](https://www.learncpp.com/cpp-tutorial/const-class-objects-and-const-member-functions/)
