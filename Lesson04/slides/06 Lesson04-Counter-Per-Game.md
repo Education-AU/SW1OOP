@@ -39,17 +39,14 @@ Two games will both start numbering players at 1. This is suitable for IDs uniqu
 ```cpp runnable Counter in main
 #include "game.h"
 int main(){
-
 Game_2 game1;
 Game_2 game2;
-
 game1.add_player("player1", 0);
 game1.add_player("player2", 10);
 game1.add_player("player3", 30);
 game2.add_player("player4", 0);
 game2.add_player("player5", 10);
 game2.add_player("player6", 30);
-
 std::cout << game1.to_string()<<"\n";
 std::cout << game2.to_string();
 return 0;

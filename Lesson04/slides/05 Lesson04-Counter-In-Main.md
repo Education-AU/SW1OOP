@@ -1,6 +1,7 @@
 ---
 title: A Counter in Main
 template: two-column
+showFooter : false
 cppHeaders:
   - assets/cpp-headers/game.h
 ---
@@ -10,11 +11,9 @@ cppHeaders:
 int main(){
 int next_id{1};
 Game_1 game;
-
 game.add_player(next_id++, "player1", 0);
 game.add_player(next_id++, "player2", 10);
 game.add_player(next_id++, "player3", 30);
-
 std::cout << game.to_string();
 return 0;
 }

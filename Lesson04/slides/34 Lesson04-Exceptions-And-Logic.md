@@ -31,9 +31,9 @@ Very importantly, exceptions are not a replacement for ordinary logic. They are 
 
 ```cpp
 try {
+    int value = 100;
     while (true) {
-        int value = 100;
-        std::cout << value;
+        std::cout << value--;
         if (value == 0)
             throw std::runtime_error("done");
         std::cout << value;

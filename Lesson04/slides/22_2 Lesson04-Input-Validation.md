@@ -16,22 +16,17 @@ int main() {
             stop = true;
         } else {
             long long result = parse_cpr_to_long(cpr);
-            if (result == -1) {
-                std::cout << "The size of cpr is wrong" << "\n";
-            } else if (result == -2) {
-                std::cout << "The spacing symbol is not correct" << "\n";
-            } else if (result == -3) {
-                std::cout << "Cpr is not all numbers" << "\n";
+            if (result == -1) {std::cout << "The size of cpr is wrong" << "\n";
+            } else if (result == -2) {std::cout << "The spacing symbol is not correct" << "\n";
+            } else if (result == -3) {std::cout << "Cpr is not all numbers" << "\n";
             } else {
                 const person *p = repository.getPerson(result);
-                if (p == nullptr) {
-                    std::cout << "Cpr does not exist" << "\n";
-                } else {
-                    std::cout << "Cpr name is " << p->name << "\n";
+                if (p == nullptr) {std::cout << "Cpr does not exist" << "\n";
+                } else {std::cout << "Cpr name is " << p->name << "\n";
                 }}}}
         return 0;
 }
 ```
 
 <!-- column -->
-You can see that this code becomes a bit verbose, and the error codes are not very descriptive. It is easy to forget to check for errors, and it is easy to misinterpret the meaning of an error code.
+You can see that this code becomes very verbose, and the error codes are not very descriptive. It is easy to forget to check for errors, and it is easy to misinterpret the meaning of an error code.

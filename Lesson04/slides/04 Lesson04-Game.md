@@ -1,7 +1,6 @@
 ---
 title: A Motivating example
 template: two-column
-showFooter : false
 ---
 
 A game contains players. Each player has an ID, a handle, and a rating.
@@ -11,11 +10,9 @@ class Player {
 public:
     Player(int id, const std::string& handle, int rating)
         : id_{id}, handle_{handle}, rating_{rating} {}
-
     int id() const { return id_; }
     const std::string& handle() const { return handle_; }
     int rating() const { return rating_; }
-
 private:
     int id_;
     std::string handle_;
@@ -42,8 +39,7 @@ public:
                 result += ", ";
             }
         }
-        result += "]}";
-        return result;
+        result += "]}"; return result;
     }
     const std::vector<Player>& players() const { return players_; }
 private:

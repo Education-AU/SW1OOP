@@ -11,7 +11,7 @@ template: two-column
 
 - A static member function has no implicit object.
 - It may use static members directly, or non-static members through an object.
-- Define an out-of-class static method normally, without repeating `static`:
+- Implement an out-of-class static method normally, without repeating `static`:
 
 ```cpp
 void Game::reset_counter() {
