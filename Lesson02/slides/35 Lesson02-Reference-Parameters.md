@@ -9,7 +9,7 @@ Compare pointer and reference parameters:
 
 `p` in `age` is an alias of the caller's object, so the change persists.
 
-
+And very importantly, `p` cannot be null, so no need to check for null before dereferencing.
 <!-- column -->
 
 ```cpp runnable reference parameter

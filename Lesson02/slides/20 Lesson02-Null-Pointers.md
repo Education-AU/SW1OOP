@@ -18,3 +18,12 @@ p = nullptr;
 `nullptr` represents a null pointer value. A null pointer does not point to an object and must not be dereferenced.
 
 Setting a pointer to `nullptr` does not destroy an object it previously pointed to.
+
+A null pointer can be checked with a conditional statement:
+
+```cpp
+if(p != nullptr) {
+    std::cout << p->to_string();
+}
+```
+An arbitrary  dangling pointer value is not a null pointer. Dereferencing a dangling pointer is undefined behavior.

@@ -4,6 +4,10 @@ template: two-column
 showFooter : false
 ---
 
+A `const` member function cannot modify data.
+
+<!-- column -->
+
 ```cpp runnable Const Member Functions
 #include<iostream>
 #include<string>
@@ -30,8 +34,3 @@ int main(){
  }
 
 ```
-
-<!-- column -->
-
-
-A `const` member function cannot modify data.

@@ -8,7 +8,10 @@ cppHeaders:
 ```cpp runnable Passing a pointer
 #include <iostream>
 #include "person.h"
-void age(person* p, int years) {
+void age(person* p=nullptr, int years=0) {
+    if(p == nullptr) {
+        return;
+    }
     p->set_age(p->get_age() + years);
 }
 int main(){

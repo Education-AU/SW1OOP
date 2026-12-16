@@ -5,6 +5,12 @@ cppHeaders:
   - assets/cpp-headers/person.h
 ---
 
+For a pointer `p`, `p[i]` means `*(p + i)`.
+
+The result must refer to an element within the array. Indexing outside its bounds is undefined behavior.
+
+<!-- column -->
+
 ```cpp runnable Index operator
 #include "person.h"
 #include <iostream>
@@ -20,9 +26,3 @@ std::cout << (*(p + 2)).to_string();
 return 0;
 }
 ```
-
-<!-- column -->
-
-For a pointer `p`, `p[i]` means `*(p + i)`.
-
-The result must refer to an element within the array. Indexing outside its bounds is undefined behavior.

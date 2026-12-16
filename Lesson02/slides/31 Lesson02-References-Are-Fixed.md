@@ -3,6 +3,12 @@ title: References Cannot Be Reseated
 template: two-column
 ---
 
+`c` remains an alias for `a`; assignment does not make it refer to `b`.
+
+After the assignments: `a` and `c` are `100`, while `b` is `40`.
+
+<!-- column -->
+
 ```cpp runnable no reseat
 #include<iostream>
 int main(){
@@ -16,9 +22,3 @@ int main(){
     return 0;
 }
 ```
-
-<!-- column -->
-
-`c` remains an alias for `a`; assignment does not make it refer to `b`.
-
-After the assignments: `a` and `c` are `100`, while `b` is `40`.

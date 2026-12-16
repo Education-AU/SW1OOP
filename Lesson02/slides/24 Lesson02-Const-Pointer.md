@@ -2,6 +2,9 @@
 title: Const Pointer
 template: two-column
 ---
+The pointer cannot be redirected after initialization, but the pointed-to `int` can be modified through it.
+
+<!-- column -->
 
 ```cpp runnable Const Pointer
 #include<iostream>
@@ -18,6 +21,4 @@ return 0;
 }
 ```
 
-<!-- column -->
 
-The pointer cannot be redirected after initialization, but the pointed-to `int` can be modified through it.

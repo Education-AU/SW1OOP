@@ -5,6 +5,13 @@ cppHeaders:
   - assets/cpp-headers/person.h
 ---
 
+Adding `2` advances by two `person` elements, not two bytes.
+
+Pointer arithmetic is defined within the same array and one past its end. Never dereference the one-past pointer.
+
+
+<!-- column -->
+
 ```cpp runnable Pointer arithmetic
 #include "person.h"
 #include <iostream>
@@ -21,9 +28,3 @@ int main(){
 
 
 ```
-
-<!-- column -->
-
-Adding `2` advances by two `person` elements, not two bytes.
-
-Pointer arithmetic is defined within the same array and one past its end. Never dereference the one-past pointer.

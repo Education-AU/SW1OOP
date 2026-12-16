@@ -6,6 +6,14 @@ cppHeaders:
   - assets/cpp-headers/mechanic.h
 ---
 
+In this example we see the effect of handling the null pointer.
+
+The mechanic can start and stop work on a car, and the mechanic's description changes accordingly.
+
+When the mechanic is not working on a car, the pointer is null, and the description reflects that.
+
+<!-- column -->
+
 ```cpp runnable Handling a Null Pointer
 #include "car.h"
 #include "mechanic.h"
@@ -22,10 +30,5 @@ int main(){
 }
 ``` 
 
-<!-- column -->
 
 
-
-In this example we see the effect of handling the null pointer. The mechanic can start and stop work on a car, and the
-mechanic's description changes accordingly. When the mechanic is not working on a car, the pointer is null, and the
-description reflects that.

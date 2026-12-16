@@ -4,6 +4,13 @@ template: two-column
 ---
 
 
+A reference **must** be initialized when declared. It cannot be left uninitialized.
+
+Each reference above binds to `a`.
+
+A reference must not outlive the object it refers to. This results in dangling references, which produce undefined behavior.
+
+<!-- column -->
 
 ```cpp runnable initialize references
 #include<iostream>
@@ -18,11 +25,3 @@ int main(){
     return 0;
 }
 ```
-
-<!-- column -->
-
-A reference **must** be initialized when declared. It cannot be left uninitialized.
-
-Each reference above binds to `a`. 
-
-A reference must not outlive the object it refers to. This results in dangling references, which produce undefined behavior.

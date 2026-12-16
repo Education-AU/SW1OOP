@@ -3,6 +3,11 @@ title: References as Aliases
 template: two-column
 ---
 
+Assigning through `b` changes `a` since both names refer to the same object.
+
+
+<!-- column -->
+
 ```cpp runnable References
 #include<iostream>
 int main(){
@@ -15,13 +20,3 @@ int main(){
     return 0;
 }
 ```
-
-<!-- column -->
-The output is:
-
-```text
-4, 4
-7, 7
-```
-
-Assigning through `b` changes `a` since both names refer to the same object.

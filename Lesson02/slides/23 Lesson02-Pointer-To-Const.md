@@ -3,6 +3,13 @@ title: Pointer to const
 template: two-column
 ---
 
+The object cannot be modified **through `p`**, but the pointer can be redirected.
+
+If `i` itself is non-const, another non-const access path can still modify it.
+
+<!-- column -->
+
+
 ```cpp runnable Pointer to const
 #include <iostream>
 int main(){
@@ -20,9 +27,3 @@ int main(){
     return 0;
 }
 ```
-
-<!-- column -->
-
-The object cannot be modified **through `p`**, but the pointer can be redirected.
-
-If `i` itself is non-const, another non-const access path can still modify it.

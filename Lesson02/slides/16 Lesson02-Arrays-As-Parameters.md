@@ -7,7 +7,12 @@ cppHeaders:
 
 When passed this way, an array decays to a pointer to its first element:
 
-```cpp
+The pointer does not carry the array length; pass it separately.
+
+
+<!-- column -->
+
+```cpp runnable Passing an array
 #include "person.h"
 #include <iostream>
 int total_age(const person* people,std::size_t size) {
@@ -26,7 +31,5 @@ int main(){
 }
 ```
 
-<!-- column -->
 
 
-The pointer does not carry the array length; pass it separately. Array references and `std::span` are alternatives.
