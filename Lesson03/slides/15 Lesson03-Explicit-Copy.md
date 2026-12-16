@@ -14,9 +14,9 @@ int main() {
     Car first{original};
     Car second = original;
     first.model = "Focus";
-    std::cout << original.model << " "
-              << first.model << " "
-              << second.model << "\n";
+    std::cout << original.to_string() << "\n"
+              << first.to_string() << "\n"
+              << second.to_string() << "\n";
 }
 ```
 

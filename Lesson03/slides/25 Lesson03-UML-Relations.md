@@ -1,22 +1,12 @@
 ---
 title: Relations in UML
-template: two-column
+template: default
 ---
 
-```text
-Car ◆──────── Engine
-Whole ◇────── Part
-```
+<img src="assets/media/l03-uml-relations-diagram.svg" alt="UML class diagram examples for composition, aggregation, association, and inheritance" style="display:block;width:100%;max-height:300px;object-fit:contain;object-position:top;">
 
-A filled diamond at the whole indicates composition. A hollow diamond indicates aggregation.
-
-<!-- column -->
-
-```text
-Mechanic ──────> Car
-            0..1
-```
-
-An association can show direction and multiplicity. Here a mechanic works on at most one car.
-
-Inheritance is shown with a hollow triangular arrow pointing to the base class.
+- Filled diamond: composition.
+- Hollow diamond: aggregation.
+  - The part can exist independently of the whole.
+- Arrow + multiplicity (`0..1`): directed association.
+- Hollow triangle arrow: inheritance (points to base class).

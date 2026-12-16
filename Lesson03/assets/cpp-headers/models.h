@@ -1,5 +1,6 @@
 #pragma once
 
+#include <sstream>
 #include <string>
 #include <vector>
 
@@ -8,7 +9,10 @@ struct Car {
     std::string model;
     int year;
     std::string to_string() const {
-        return make + " " + model + " (" + std::to_string(year) + ")";
+        std::ostringstream out;
+        out << make << " " << model << " (" << year << ")"
+            << " @" << static_cast<const void*>(this);
+        return out.str();
     }
 };
 

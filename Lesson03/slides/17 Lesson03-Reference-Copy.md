@@ -8,6 +8,9 @@ template: two-column
 
 struct Counter {
     int& value;
+    std::string to_string() const {
+        return std::to_string(value)+" @" + std::to_string(reinterpret_cast<std::uintptr_t>(&value));
+    }
 };
 
 int main() {
@@ -15,8 +18,8 @@ int main() {
     Counter first{count};
     Counter second{first};
     ++second.value;
-    std::cout << first.value << "\n";
-    std::cout << second.value << "\n";
+    std::cout << first.to_string() << "\n";
+    std::cout << second.to_string() << "\n";
 }
 ```
 
