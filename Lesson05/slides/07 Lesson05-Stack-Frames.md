@@ -15,7 +15,7 @@ int main() {
     int x;
     char c = 'a';
     bool test = false;
-    int array[array_size]{};
+    int array[array_size];
     x = f(8);
 }
 ```

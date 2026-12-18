@@ -8,7 +8,9 @@ class Game {
 public:
     explicit Game(int capacity)
         : capacity_{capacity},
-          players_{new Player[capacity]} {}
+          players_{new Player[capacity]{} } {}
+          // notice that the array is allocated with `new[]` 
+          //and initialized with `{}`
 
     // More members omitted.
 

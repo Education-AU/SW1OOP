@@ -42,4 +42,4 @@ int main() {
 }
 ```
 
-After deletion, accessing the object through the old pointer is undefined behavior therefor it should be set to `nullptr` to ensure that the dangling pointer is not used.
+After deletion, accessing the object through the old pointer is undefined behavior therefore, it should be set to `nullptr` to ensure that the dangling pointer is not used.

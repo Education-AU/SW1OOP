@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="460" viewBox="0 0 980 460" role="img" aria-labelledby="title desc">
+  <title id="title">Linked-list overview</title>
+  <desc id="desc">A node stores data directly and has a next pointer; nodes are chained to form a linked list.</desc>
+  <defs>
+    <style>
+      .title { font: 700 28px Arial, sans-serif; fill: #0f172a; }
+      .label { font: 600 18px Arial, sans-serif; fill: #0f172a; }
+      .small { font: 16px Arial, sans-serif; fill: #334155; }
+      .box { fill: #ffffff; stroke: #1e293b; stroke-width: 2; }
+      .headbox { fill: #fef3c7; stroke: #d97706; stroke-width: 2; }
+      .data { fill: #dbeafe; stroke: #2563eb; stroke-width: 2; }
+      .next { fill: #dcfce7; stroke: #16a34a; stroke-width: 2; }
+      .arrow { stroke: #0f172a; stroke-width: 3; fill: none; marker-end: url(#m); }
+    </style>
+    <marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#0f172a"/>
+    </marker>
+  </defs>
+
+  <text x="30" y="40" class="title">Linked-list idea</text>
+
+  <!-- Row 1: one node -->
+  <text x="30" y="82" class="label">1) Single node structure</text>
+  <text x="490" y="88" text-anchor="middle" class="label">link</text>
+  <rect x="320" y="95" width="340" height="95" rx="8" class="box"/>
+  <rect x="338" y="112" width="185" height="60" rx="6" class="data"/>
+  <rect x="533" y="112" width="110" height="60" rx="6" class="next"/>
+  <text x="443" y="147" text-anchor="middle" class="label">data</text>
+  <text x="588" y="147" text-anchor="middle" class="label">next: link*</text>
+  <text x="320" y="214" class="small">Blue: embedded data object</text>
+  <text x="320" y="238" class="small">Green: pointer to next node</text>
+
+  <!-- Row 2: list -->
+  <text x="30" y="286" class="label">2) Linked list with head pointer</text>
+  <text x="30" y="306" class="small">head is a pointer: link* head</text>
+  <text x="30" y="326" class="small">head points to the first link.</text>
+
+  <text x="250" y="346" class="small">first link</text>
+  <rect x="250" y="354" width="160" height="75" rx="8" class="box"/>
+  <rect x="260" y="367" width="95" height="48" rx="6" class="data"/>
+  <rect x="360" y="367" width="40" height="48" rx="6" class="next"/>
+  <text x="307" y="396" text-anchor="middle" class="small">data</text>
+
+  <rect x="480" y="354" width="160" height="75" rx="8" class="box"/>
+  <rect x="490" y="367" width="95" height="48" rx="6" class="data"/>
+  <rect x="590" y="367" width="40" height="48" rx="6" class="next"/>
+  <text x="537" y="396" text-anchor="middle" class="small">data</text>
+
+  <rect x="680" y="354" width="160" height="75" rx="8" class="box"/>
+  <rect x="690" y="367" width="95" height="48" rx="6" class="data"/>
+  <rect x="790" y="367" width="40" height="48" rx="6" class="next"/>
+  <text x="737" y="396" text-anchor="middle" class="small">data</text>
+  <text x="810" y="396" text-anchor="middle" class="small">null</text>
+
+  <path d="M400 391 H475" class="arrow"/>
+  <path d="M630 391 H675" class="arrow"/>
+  <rect x="20" y="370" width="150" height="42" rx="6" class="headbox"/>
+  <text x="95" y="397" text-anchor="middle" class="label">head : link*</text>
+  <path d="M170 391 H245" class="arrow"/>
+</svg>
