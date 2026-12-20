@@ -3,7 +3,7 @@ title: Deleting the Copy Constructor
 template: two-column
 ---
 
-If a game must not be copied, explicitly disable copy construction:
+If a game should not be copied, explicitly disable copy construction:
 
 ```cpp
 class game {

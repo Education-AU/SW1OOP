@@ -1,5 +1,5 @@
 ---
-title: When Is a Custom Copy Constructor Needed?
+title: When is a Custom Copy Constructor Needed?
 template: two-column
 ---
 

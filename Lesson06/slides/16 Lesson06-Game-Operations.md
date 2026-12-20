@@ -1,6 +1,7 @@
 ---
 title: Adding and Accessing Players
 template: two-column
+showFooter: false
 ---
 
 ```cpp
@@ -31,3 +32,7 @@ const player* get(int index) const {
 ```
 
 The game owns the returned player; the pointer returned by `get` is non-owning and const.
+
+You should be aware that the pointer returned by `get` may become dangling if the game is destroyed or if the player is removed from the game.
+
+And also, someone could delete the pointer returned by `get`, and then the game in the array becomes invalid.

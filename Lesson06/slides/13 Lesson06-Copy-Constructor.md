@@ -18,7 +18,7 @@ First, consider simple values and objects whose copy constructors only copy such
 
 <!-- column -->
 
-If you do not write a copy constructor, C++ can generate one that copies each base and member:
+If you do not write a copy constructor, C++ can generate one that copies each member:
 
 1. Simple values, such as integers, are copied.
 2. Object members are copied recursively through their copy constructors. If a member's class has an implemented copy constructor, that constructor controls how the member is copied.
