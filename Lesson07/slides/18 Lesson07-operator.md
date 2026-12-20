@@ -15,4 +15,6 @@ bool operator==(const complex_number& left,const complex_number& right) {
 }
 ```
 
-This compares the `double` values exactly.
+This compares `double` values exactly, which can be a bad idea after arithmetic because floating-point rounding can make mathematically equal results differ by tiny amounts (for example `0.9999999999999999 != 1.0`).
+
+In practice, compare with a small tolerance (`epsilon`) when values come from calculations.

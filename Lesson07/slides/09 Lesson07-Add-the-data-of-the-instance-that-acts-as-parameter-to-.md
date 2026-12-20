@@ -16,6 +16,8 @@ void operator+(const complex_number& right) {
 
 This is unusual: conventionally `+` returns a new value, while `+=` modifies the left operand.
 
+The `+=` is also an operator that can be overloaded, and is often implemented as a member function. We'll come back to this later.
+
 <!-- column -->
 
 ```cpp runnable addng complex numbers

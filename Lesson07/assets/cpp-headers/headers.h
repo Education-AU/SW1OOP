@@ -1,4 +1,20 @@
 #include<string>
+
+class complex_number_no_operator {
+public:
+    complex_number_no_operator(double x = 0, double y = 0)
+        : x_(x), y_(y) {}
+
+    std::string to_string() const {
+        return std::to_string(x_) + "+i" + std::to_string(y_);
+    }
+
+private:
+    double x_;
+    double y_;
+};
+
+
 class complex_number {
     friend complex_number operator+(const complex_number& , const complex_number&);
 public:
@@ -143,6 +159,42 @@ std::ostream& operator<<(std::ostream& os,const complex_number_5& complex) {
     os << complex.to_string();
     return os;
 }
+class int_array_only_read {
+public:
+    int_array_only_read(int initial_size, int re_alloc_size):
+        size_(initial_size),
+        head_(0),
+        re_alloc_size_(re_alloc_size),
+        array_(new int[initial_size]) {}
+    ~int_array_only_read(){
+        delete[] array_;
+    }
+    int_array_only_read(const int_array_only_read&)=delete;
+    int_array_only_read& operator=(const int_array_only_read&)=delete;
+
+    void push_back(int value){
+        if(head_ == size_){
+            int* new_array = new int[size_ + re_alloc_size_];
+            for(int i = 0; i < size_; ++i){
+                new_array[i] = array_[i];
+            }
+            delete[] array_;
+            array_ = new_array;
+            size_ += re_alloc_size_;
+        }
+        array_[head_] = value;
+        ++head_;
+    }
+    int operator[](int i) const {
+        return array_[i];
+    }
+
+private:
+    int size_;
+    int head_;
+    int re_alloc_size_;
+    int* array_;
+};
 
 class int_array {
 public:

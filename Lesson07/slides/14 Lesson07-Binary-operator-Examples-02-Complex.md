@@ -19,10 +19,14 @@ class complex_number_5 {
       double x_;
       double y_;
   };
+
+complex_number_5 operator*(const complex_number_5& left,const complex_number_5& right);
 ```
 
 <!-- column -->
 
-We also declare `operator*` as a friend so it can access the real and imaginary parts directly.
+We declare `operator*` as a friend so it can access the real and imaginary parts directly.
+
+As a default rule, also add the namespace-scope declaration outside the class in the same header.
 
 The next slide implements multiplication and shows an example.

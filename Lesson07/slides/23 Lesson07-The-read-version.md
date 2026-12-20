@@ -6,7 +6,7 @@ cppHeaders:
 ---
 
 ```cpp
-int int_array::operator[](int i) const {
+int int_array_only_read::operator[](int i) const {
     return array_[i];
 }
 ```
@@ -20,11 +20,12 @@ stored element.
 #include "headers.h"
 #include <iostream>
 int main() {
-    int_array array(2, 4);
+    int_array_only_read array(2, 4);
     array.push_back(1);
     array.push_back(2);
     array.push_back(3);
     int result = array[2];
+    //array[1]=1; //error: assignment of read-only location 'array_only_read::operator[](int) const'
     std::cout << result;
     return 0;
 }

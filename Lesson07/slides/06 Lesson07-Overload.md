@@ -13,4 +13,4 @@ Operator overloads can be implemented in two main ways:
 
 2. As a **free function**
    - A non-friend function.
-   - A friend function.
+   - A friend function (also add a namespace-scope declaration outside the class).

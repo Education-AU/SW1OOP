@@ -22,6 +22,8 @@ private:
     double x_;
     double y_;
 };
+
+complex_number operator+(const complex_number& left,const complex_number& right);
 ```
 
 <!-- column -->
@@ -38,10 +40,4 @@ complex_number operator+(
 }
 ```
 
-An ordinary namespace-scope declaration can also be provided, for example in a header:
-
-```cpp
-complex_number operator+(
-    const complex_number& left,
-    const complex_number& right);
-```
+In most cases, the friend declaration alone is enough. In general, still add the namespace-scope declaration outside the class in the same header.
