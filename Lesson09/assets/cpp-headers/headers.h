@@ -1,6 +1,8 @@
 #include <iostream>
 #include <string>
 #include <utility>
+#include <map>
+#include<vector>
 
 class Person {
     friend bool operator<(const Person& left, const Person& right) {
@@ -9,6 +11,10 @@ class Person {
 public:
     Person(int ssn, const std::string& name)
         : ssn_(ssn), name_(name) {}
+    Person (const Person& other)
+        : ssn_(other.ssn_), name_(other.name_) {
+        std::cout << "Copy constructor called for " << name_ << "\n";
+    }
 
     friend std::ostream& operator<<(std::ostream& os, const Person& person) {
         return os << "ssn: " << person.ssn_ << " Name: " << person.name_;
@@ -34,4 +40,10 @@ public:
 private:
     int ssn_;
     std::string name_;
+};
+
+struct cat {
+    int ear_tag;
+    std::string name;
+    std::string address;
 };

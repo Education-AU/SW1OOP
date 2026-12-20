@@ -1,0 +1,5 @@
+---
+title: "Solutions"
+template: section
+---
+
