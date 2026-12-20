@@ -1,5 +1,5 @@
 ---
-title: "Function templates"
+title: "Template Functions"
 template: two-column
 ---
 

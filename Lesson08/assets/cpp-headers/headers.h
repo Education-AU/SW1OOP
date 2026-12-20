@@ -3,6 +3,8 @@
 #include <iostream>
 #include <cstddef>
 #include <sstream>
+#include <stdexcept>
+#include <vector>
 int max(const int* p, size_t size) {
     const int* largest = p;
     for (size_t i = 0; i < size; ++i) {
@@ -64,6 +66,93 @@ T sum(T* p, size_t size) {
     }
     return total;
 }
+
+template <typename T>
+std::vector<T> bubble_sort(std::vector<T> v) {
+    if (v.empty()) {
+        return v;
+    }
+    for (size_t i = 0; i + 1 < v.size(); ++i) {
+        for (size_t j = v.size() - 1; j > i; --j) {
+            if (v[j]<v[j - 1]) {
+                T temp = v[j - 1];
+                v[j - 1] = v[j];
+                v[j] = temp;
+            }
+        }
+    }
+    return v;
+}
+
+class Person {
+public:
+    Person(const std::string& name, int age)
+        : name_(name), age_(age) {}
+
+    bool operator<(const Person& right) const {
+        return age_ < right.age_;
+    }
+
+    std::string to_string() const {
+        return name_ + " (" + std::to_string(age_) + ")";
+    }
+
+private:
+    std::string name_;
+    int age_;
+};
+
+std::ostream& operator<<(std::ostream& os, const Person& person) {
+    os << person.to_string();
+    return os;
+}
+
+template <typename T>
+class Stack {
+public:
+    T peek() const {
+        if (data_.empty())
+            throw std::runtime_error("Stack is empty");
+        return data_.back();
+    }
+
+    void push(T t) {
+        data_.push_back(t);
+    }
+
+    void pop() {
+        if (data_.empty())
+            throw std::runtime_error("Stack is empty");
+        data_.pop_back();
+    }
+
+private:
+    std::vector<T> data_;
+};
+
+template <typename T>
+class Queue {
+public:
+    T peek() const {
+        if (data_.empty())
+            throw std::runtime_error("Queue is empty");
+        return data_.front();
+    }
+
+    void push(T t) {
+        data_.push_back(t);
+    }
+
+    void pop() {
+        if (data_.empty())
+            throw std::runtime_error("Queue is empty");
+        data_.erase(data_.begin());
+    }
+
+private:
+    std::vector<T> data_;
+};
+
 class vector {
 friend vector operator+(const vector& lhs, const vector& rhs);
 public:

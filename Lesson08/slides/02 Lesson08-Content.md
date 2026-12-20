@@ -4,7 +4,7 @@ template: content
 
 ---
 
-- Template functions
-- Template classes
-- [Function templates](https://www.learncpp.com/cpp-tutorial/function-templates/)
-- [Class templates](https://www.learncpp.com/cpp-tutorial/class-templates/)
+- Template functions ([Function templates](https://www.learncpp.com/cpp-tutorial/function-templates/))
+- Template classes ([Class templates](https://www.learncpp.com/cpp-tutorial/class-templates/))
+- Exercises
+- Solutions
