@@ -7,6 +7,6 @@ The first task in each lesson is a theory task, which means an exhibition of  th
 
 On the left an overview of the course 
 
-In the middle a coding area that can be used for experimentation
+In the middle a coding area for solving in exercises and experimentation in theory sections
 
 On the right a textual presentation of the descriptive content

@@ -1,16 +1,28 @@
 ---
 title: "Tool Chain"
-template: default
+template: two-column
 ---
 
-In CLion, the toolchain refers to the set of tools required to build, run, and debug a project. 
+In CLion, the toolchain is the set of tools used to build, run, and debug your C++ project.
 
 It typically includes:
 
-Compiler, the program that converts source code into machine code (e.g., GCC, Clang, or MSVC).
+- **CMake**: reads `CMakeLists.txt` and generates build files.
+- **Build Tool**: executes the build steps (for example Ninja or Make).
+- **C/C++ Compilers**: translate source code to object files (for example GCC, Clang, or MSVC).
+- **Linker**: combines object files and libraries into the final executable.
+- **Debugger**: helps inspect and debug the running program.
 
-Linker Combines object files into a final executable.
+<!-- column -->
 
-Build Tool Used to automate the build process (e.g.,CMake, Make, or Ninja).
+You configure the toolchain in:
 
-You set up the toolchain in CLion by:
+`Settings -> Build, Execution, Deployment -> Toolchains`
+
+Typical setup flow:
+
+1. Select the toolchain type (MinGW, Visual Studio, WSL, Docker, Remote, or System).
+2. Verify or choose CMake and the build tool.
+3. Verify compiler paths and versions.
+4. Select a debugger.
+5. Apply and use the toolchain from your CMake profile.

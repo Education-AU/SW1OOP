@@ -3,7 +3,7 @@ title: "Reload"
 template: two-column
 ---
 
-- It might be necessary to reload the cmake file after configuration
+- It might be necessary to reload the CMake-file after re-configuration
 
 <!-- column -->
 

@@ -3,7 +3,7 @@ title: Course Materials
 template: default
 ---
 
-The primary written material for this course is a website: Learn Cpp
+The primary reference material for this course is a website named: Learn Cpp
 https://www.learncpp.com/
 
 It is a tutorial, organized as a book with examples and exercises.

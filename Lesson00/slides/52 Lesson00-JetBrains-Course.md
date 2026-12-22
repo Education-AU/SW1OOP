@@ -13,7 +13,7 @@ JetBrains also has a lot of courses in the JetBrains marketplace that you can ex
 
 I have not published the courses to the JetBrains Marketplace so they should be loaded from a zip file
 
-The first course is `Lesson01Tutorial.zip`, which can be downloaded from this slide
+The first course is `Lesson01Tutorial.zip`, which can be downloaded from Lesson01 slide deck.
 
 <!-- column -->
 

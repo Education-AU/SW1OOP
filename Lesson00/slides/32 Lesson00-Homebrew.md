@@ -3,17 +3,24 @@ title: "Homebrew"
 template: default
 ---
 
-To install homebrew open a terminal and
+Homebrew is a package manager for macOS.  
+It makes it easy to install and update developer tools from the terminal.
 
+Install Homebrew:
 
+```bash
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+```
 
-Verify in terminal by call
-brew –version
+Verify the installation:
 
-Update homebrew in terminal to be sure, call
+```bash
+brew --version
 brew update
+```
 
-Now you install gcc/g++ by calling in terminal
+Install GCC/G++:
 
-brew install gcc                                                   
+```bash
+brew install gcc
+```

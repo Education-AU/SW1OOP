@@ -7,6 +7,8 @@ When the descriptive part is completed move on to exercises by pushing next
 
 This is a multiple choice task just to warm up
 
+Use the main window to experiment for getting correct answers
+
 When you have ticked your choices
 
 Push check

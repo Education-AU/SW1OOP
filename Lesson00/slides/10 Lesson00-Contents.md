@@ -4,7 +4,7 @@ template: default
 ---
 
 - Why JetBrains products
-- Installing IDE's and specifically Clion
+- Installing IDE's and specifically CLion
 - CLion
 - Details
 - Cmake
