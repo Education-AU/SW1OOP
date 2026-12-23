@@ -9,6 +9,6 @@ downloads:
     label: Download Previous Written Exam
     text: This is a former written exam. The dirs ending with solution are solutions to the problems in the exam. You should try to solve the problems in the appropriate dirs before looking at the solutions.
   - file: assets/downloads/Exercises_solution.zip
-    label: Download Exercises Solution
-    text: Exercise solution for vector version.
+    label: Download Exercise 1 Solution
+    text: Exercise solution Exercise 1 vector version.
 ---

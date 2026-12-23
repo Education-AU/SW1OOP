@@ -15,9 +15,19 @@ This syntax is called **copy-list initialization**.
 
 An `explicit` constructor cannot be used this way:
 
-```cpp
-explicit person(std::string name, int age);
+```cpp runnable explicit
+#include<string>
+class person {
+public:
+    explicit person(std::string name, int age)
+        : name(name), age(age) {}
 
-person p{"John Doe", 2};    // OK
-// person q = {"John Doe", 2}; // error
+private:
+    std::string name;
+    int age;
+};
+int main(){
+    person p{"John Doe", 2};    // OK
+    person q = {"John Doe", 2}; // error
+}
 ```

@@ -3,7 +3,7 @@ title: Defining variables
 template: two-column
 ---
 
-Define a variable by specifying its type and name:
+We define a variable by specifying its type and name:
 
 ```cpp
 SomeType variableName;

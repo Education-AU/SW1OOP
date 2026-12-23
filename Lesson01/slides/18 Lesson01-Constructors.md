@@ -26,3 +26,11 @@ person p2{"John Doe", 20, 1.89};
 ```
 
 The constructor initializes the object's members.
+
+Prefer member initializer lists (`: name(...), age(...), ...`) over assigning inside the constructor body.
+
+Why:
+
+- members are initialized directly (no extra default-then-assign step),
+- required for `const` members and reference members,
+- often more efficient for class-type members (for example `std::string`).

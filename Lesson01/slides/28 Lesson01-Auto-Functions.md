@@ -10,6 +10,7 @@ auto max(int i, int j) -> int {
     return i < j ? j : i;
 }
 ```
+This is used when the return type is not obvious from the function signature, such as when it depends on the types of the parameters.
 
 <!-- column -->
 

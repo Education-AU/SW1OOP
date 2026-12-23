@@ -25,3 +25,9 @@ x[4] = 4;
 ```
 
 Each element must be assigned before it is read. Initializer lists are often more concise.
+
+Or simply use default initialization which for int is `0`:
+
+```cpp
+int x[5]{};
+```
