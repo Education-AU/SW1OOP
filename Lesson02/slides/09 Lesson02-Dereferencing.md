@@ -24,4 +24,4 @@ std::cout << (*ptr).to_string();
 std::cout << ptr->to_string();
 ```
 
-Only dereference a valid pointer to a live object otherwise undefined behavior may occur.
+Only dereference a valid pointer to a live object; otherwise, undefined behavior may occur.

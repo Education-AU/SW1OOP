@@ -6,7 +6,7 @@ template: two-column
 Initialize a pointer even when it does not yet point to an object:
 
 ```cpp
-person* p = nullptr;
+person* p{};//or person* p=nullptr 
 
 person john{"John Doe", 45};
 p = &john;
@@ -23,6 +23,10 @@ A null pointer can be checked with a conditional statement:
 
 ```cpp
 if(p != nullptr) {
+    std::cout << p->to_string();
+}
+//or
+if(p) {
     std::cout << p->to_string();
 }
 ```

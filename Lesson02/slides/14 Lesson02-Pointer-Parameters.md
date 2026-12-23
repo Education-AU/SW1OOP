@@ -15,10 +15,10 @@ void age(person* p=nullptr, int years=0) {
     p->set_age(p->get_age() + years);
 }
 int main(){
-    person p("Ada", 30);
-    std::cout << p.to_string() << " years old." << std::endl;
-    age(&p, 5);
-    std::cout << p.to_string() << " years old." << std::endl;
+    person person("Ada", 30);
+    std::cout << person.to_string() << " years old." << std::endl;
+    age(&person, 5);
+    std::cout << person.to_string() << " years old." << std::endl;
     return 0;
 }
 ```
@@ -29,4 +29,4 @@ The pointer parameter is passed **by value**: Its address value is copied, not t
 
 The function accesses the caller's object through that pointer. Here, `p` must point to a valid `person`.
 
-`&p` supplies the original object's address, so `age` modifies that object.
+In main, &person passes the address of the caller's object. Inside age, the pointer parameter refers to that same object, so age modifies the original object.

@@ -18,4 +18,4 @@ Both pointers must point to live objects. `get_age()` must be a `const` member f
 
 Use `const` when mutation is not needed. If null is not meaningful, **references** may express the interface more clearly.
 
-References are the next topic
+References are the next topic.

@@ -13,9 +13,9 @@ Suppose `group` stores `std::vector<person> people_`:
 
 ```cpp
 person& find(const std::string& name) {
-    for (auto& p : people_) {
-        if (p.name == name)
-            return p;
+    for (auto& person : people_) {
+        if (person.name == name)
+            return person;
     }
     throw std::invalid_argument("No such person");
 }

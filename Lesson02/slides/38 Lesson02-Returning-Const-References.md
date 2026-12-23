@@ -11,9 +11,9 @@ The same lifetime and vector-invalidation rules still apply.
 
 ```cpp
 const person& find(const std::string& name) const {
-    for (const auto& p : people_) {
-        if (p.name == name)
-            return p;
+    for (const auto& person : people_) {
+        if (person.name == name)
+            return person;
     }
     throw std::invalid_argument("No such person");
 }

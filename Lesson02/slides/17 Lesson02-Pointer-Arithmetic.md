@@ -17,14 +17,14 @@ Pointer arithmetic is defined within the same array and one past its end. Never 
 #include <iostream>
 int main(){
     person people[]{
-    {"John Doe", 45},
-    {"Jane Doe", 35},
-    {"Jennifer Doe", 25}
+        {"John Doe", 45},
+        {"Jane Doe", 35},
+        {"Jennifer Doe", 25}
     };
     person* p = people;
     std::cout << (p + 2)->to_string();
     return 0;
-};
+}
 
 
 ```
