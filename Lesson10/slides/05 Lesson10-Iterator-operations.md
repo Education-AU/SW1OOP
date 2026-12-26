@@ -3,12 +3,23 @@ title: "Iterator operations"
 template: two-column
 ---
 
-- Iterators can be moved by operators like
-- ++, --. +=,-=, +n, -n, [] operator..
-- Objects and their methods referred by Iterators are dereferenced like pointers by  *, -&gt;   operators.
-- Iterators can be compared ==,!= and sometimes &lt;, &gt;, &lt;= and &gt;=
+Common iterator operations (depending on iterator category):
+
+- Move forward/backward: `++it`, `--it`
+- Random-access arithmetic: `it + n`, `it - n`, `it += n`, `it -= n`
+- Indexing (random-access only): `it[n]`
+- Dereference/member access: `*it`, `it->member`
 
 <!-- column -->
 
-- The methods erase and find use and return iterators
-- Iterators are used in loops.
+Comparisons:
+
+- Always available: `==`, `!=`
+- Random-access iterators also support ordering comparisons: `<`, `>`, `<=`, `>=`
+
+Common STL methods that use iterators:
+
+- `erase(...)` takes iterators and often returns an iterator
+- `find(...)` returns an iterator to the match or `end()`
+
+Using iterators is a standard way to traverse containers in loops.

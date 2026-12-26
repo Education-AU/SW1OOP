@@ -14,15 +14,15 @@ The result must refer to an element within the array. Indexing outside its bound
 ```cpp runnable Index operator
 #include "person.h"
 #include <iostream>
-int main(){
-person people[]{
-    {"John Doe", 45},
-    {"Jane Doe", 35},
-    {"Jennifer Doe", 25}
-};
-person* p = people;
-std::cout << p[2].to_string()<<std::endl;
-std::cout << (*(p + 2)).to_string();
-return 0;
+int main() {
+    person people[]{
+        {"John Doe", 45},
+        {"Jane Doe", 35},
+        {"Jennifer Doe", 25}
+    };
+    person* p = people;
+    std::cout << p[2].to_string() << std::endl;
+    std::cout << (*(p + 2)).to_string();
+    return 0;
 }
 ```

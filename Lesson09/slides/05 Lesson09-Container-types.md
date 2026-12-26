@@ -3,12 +3,12 @@ title: "Container types"
 template: two-column
 ---
 
-Containers have many detailed features. We will in the following look at some general features.
+Containers have many detailed features. Here we focus on the main categories.
 
-There are basically two main types of containers and a third somewhat special type that is built on the previous two types. The following slide shows the three main types of containers:
+There are two primary container categories and one adapter category built on top of them.
 
 <!-- column -->
 
 - **Sequential containers**
 - **Associative containers**
-- **Container adapters**, sometimes the following type is considered special too, but as its name indicates, they build on the previous types:
+- **Container adapters** (built on top of existing containers)

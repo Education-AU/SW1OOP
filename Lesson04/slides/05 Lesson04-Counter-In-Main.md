@@ -8,14 +8,14 @@ cppHeaders:
 
 ```cpp runnable Counter in main
 #include "game.h"
-int main(){
-int next_id{1};
-Game_1 game;
-game.add_player(next_id++, "player1", 0);
-game.add_player(next_id++, "player2", 10);
-game.add_player(next_id++, "player3", 30);
-std::cout << game.to_string();
-return 0;
+int main() {
+    int next_id{1};
+    Game_1 game;
+    game.add_player(next_id++, "player1", 0);
+    game.add_player(next_id++, "player2", 10);
+    game.add_player(next_id++, "player3", 30);
+    std::cout << game.to_string();
+    return 0;
 }
 ```
 

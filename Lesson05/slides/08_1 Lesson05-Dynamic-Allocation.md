@@ -1,13 +1,17 @@
 ---
-title: Dynamic Allocation
-template: default
+title: Dynamic Allocation Responsibility
+template: two-column
 ---
-When using dynamic memory-allocation the responsibility of allocating and de-allocating memory is entirely on the shoulders of the programmer!
 
-So, two operations are needed
+With dynamic allocation, the programmer is responsible for making sure memory is released correctly when it is no longer needed.
+
+Each allocation must be released exactly once (`delete` / `delete[]`).
+
+Core operations:
 
 - Allocate memory, which is performed by the **new operator**
-- De-allocate, Free, destroy or delete memory which is performed by the **delete operator**
+- De-allocate memory, which is performed by the **delete operator**
 
+<!-- column -->
 
-The new operator allocates memory for a specific type and returns a pointer of the given type containing the start address of the allocated memory.
+The `new` operator allocates memory for a specific type and returns a pointer to the allocated object.

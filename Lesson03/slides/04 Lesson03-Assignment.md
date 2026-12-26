@@ -15,8 +15,8 @@ x = 12.2;
 
 <!-- column -->
 
-For scalar simple data types, assignment replaces the stored value.
+For simple scalar data types, assignment replaces the stored value.
 
-For class types, assignment invokes an assignment operator. 
+For class types, assignment invokes an assignment operator.
 
 Its behavior matters when members represent other objects or relationships.

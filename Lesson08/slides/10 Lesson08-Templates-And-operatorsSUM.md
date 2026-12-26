@@ -3,10 +3,8 @@ title: "Templates And Operators"
 template: two-column
 ---
 
-- Operator overloading, which we have discussed is a significant part of using templates. Why ?
-- Assume that the template function
-- T sum(T*,int)
-- is to be used in connection with a user defined type.
+- Operator overloading is a significant part of using templates.
+- Assume the template function `T sum(const T*, size_t, T)` is used with a user-defined type.
 
 For a user-defined type, `sum` also needs that type to support `operator+`. This `vector` class has coordinates but does not yet define addition:
 

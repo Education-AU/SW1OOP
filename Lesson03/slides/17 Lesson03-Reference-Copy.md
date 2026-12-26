@@ -5,22 +5,23 @@ template: two-column
 
 ```cpp runnable Copying a reference
 #include <iostream>
-
+#include <sstream>
+#include <string>
 struct Counter {
     int& value;
     std::string to_string() const {
-        return std::to_string(value)+" @" + std::to_string(reinterpret_cast<std::uintptr_t>(&value));
+        std::ostringstream out;
+        out << value << " @" << &value;
+        return out.str();
     }
 };
-
 int main() {
     int count{1};
     Counter first{count};
     Counter second{first};
     ++second.value;
     std::cout << first.to_string() << "\n";
-    std::cout << second.to_string() << "\n";
-}
+    std::cout << second.to_string() << "\n";}
 ```
 
 <!-- column -->

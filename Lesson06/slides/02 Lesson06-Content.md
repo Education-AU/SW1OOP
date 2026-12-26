@@ -13,6 +13,6 @@ template: two-column
 <!-- column -->
 
 - **Copy assignment and the rule of three**
-  - [Copy constructors](https://www.learncpp.com/cpp-tutorial/the-copy-constructor/)
-  - [Copy assignment](https://www.learncpp.com/cpp-tutorial/overloading-the-assignment-operator/)
-  - [Shallow and deep copying](https://www.learncpp.com/cpp-tutorial/shallow-vs-deep-copying/)
+  - Copy constructors ([Copy constructors](https://www.learncpp.com/cpp-tutorial/the-copy-constructor/))
+  - Copy assignment ([Copy assignment](https://www.learncpp.com/cpp-tutorial/overloading-the-assignment-operator/))
+  - Shallow and deep copying ([Shallow and deep copying](https://www.learncpp.com/cpp-tutorial/shallow-vs-deep-copying/))

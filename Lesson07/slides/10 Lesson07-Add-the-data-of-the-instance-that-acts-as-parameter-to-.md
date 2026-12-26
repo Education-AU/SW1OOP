@@ -18,9 +18,11 @@ complex_number& operator+(
 
 Returning `*this` allows chaining, but this behavior is normally implemented as `operator+=`, not `operator+`.
 
+This example shows that a mutating `operator+` is possible, but `operator+=` remains the recommended operator for this intent.
+
 <!-- column -->
 
-```cpp runnable addng complex numbers
+```cpp runnable adding complex numbers
 #include "headers.h"
 #include <iostream>
 int main() {

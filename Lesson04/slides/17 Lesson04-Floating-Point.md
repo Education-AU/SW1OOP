@@ -29,7 +29,5 @@ converting a non-finite value to an integer is undefined behavior.
 
 Check the input explicitly rather than relying on division by zero to signal an empty collection.
 
-On the other hand one could act on the NaN result, for example by returning a default value or throwing an exception.
-
-In this case this one could understand the nan as an error signal, and handle it accordingly. But it is not a good idea
-to rely on this behavior for error handling in general.
+You can still handle a NaN result (for example, return a default value or throw an exception).
+However, NaN should not be your primary error-signaling mechanism in this case.

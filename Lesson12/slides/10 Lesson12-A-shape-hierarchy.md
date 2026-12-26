@@ -3,9 +3,9 @@ title: "A shape hierarchy"
 template: two-column
 ---
 
-Imagine a drawing program that can draw simple shapes
+Imagine a drawing program that can draw simple shapes.
 
-We take offset in this simple hierarchy
+We start with this simple class hierarchy.
 
 <!-- column -->
 

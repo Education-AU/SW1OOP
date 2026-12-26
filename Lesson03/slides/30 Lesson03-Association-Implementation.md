@@ -30,4 +30,4 @@ struct Mechanic {
 
 The pointer is non-owning: starting or stopping work does not create or destroy a car.
 
-`do_work` must check for `nullptr` before dereferencing. A null check alone cannot detect a dangling pointer.
+Any method that dereferences `works_on` must check for `nullptr` first. A null check alone cannot detect a dangling pointer.

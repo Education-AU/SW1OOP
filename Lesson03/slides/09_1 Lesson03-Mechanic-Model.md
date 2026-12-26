@@ -22,7 +22,7 @@ struct Mechanic {
             result += "no car";
         }
         return result;
-    
+    }
 };
 ```
 

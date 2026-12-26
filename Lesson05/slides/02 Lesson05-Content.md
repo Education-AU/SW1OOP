@@ -20,7 +20,7 @@ template: two-column
     - [LearnCpp: memory leaks](https://www.learncpp.com/cpp-tutorial/dynamic-memory-allocation-with-new-and-delete/)
   - Composition and association
   - Null and dangling pointers
-    - [LearnCpp:Destructors](https://www.learncpp.com/cpp-tutorial/destructors/)
-    - [LearnCpp: dangling pointers](https://www.learncpp.com/cpp-tutorial/null-pointers/)
+    - [LearnCpp: Destructors](https://www.learncpp.com/cpp-tutorial/destructors/)
+    - [LearnCpp: null pointers and dangling pointers](https://www.learncpp.com/cpp-tutorial/null-pointers/)
 - **The `this` pointer**
-     - [LearnCpp: the hidden this pointer and member function chaining](https://www.learncpp.com/cpp-tutorial/the-hidden-this-pointer-and-member-function-chaining/)
+  - [LearnCpp: the hidden this pointer and member function chaining](https://www.learncpp.com/cpp-tutorial/the-hidden-this-pointer-and-member-function-chaining/)

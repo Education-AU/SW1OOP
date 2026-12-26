@@ -5,7 +5,11 @@ showFooter: false
 cppHeaders:
   - assets/cpp-headers/headers.h
 ---
-We could also store pointers to heap objects in the container. The container owns the objects and is responsible for deleting them. This is a more realistic scenario.
+
+We can also store pointers to heap objects.
+
+In this version, the container is **owning**: every `new` object must be deleted exactly once.
+This models realistic ownership, but it is manual and therefore easy to get wrong.
 
 <!-- column -->
 

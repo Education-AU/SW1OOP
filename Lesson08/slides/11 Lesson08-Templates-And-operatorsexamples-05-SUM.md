@@ -15,11 +15,13 @@ The addition operator supplies the operation required by `sum`:
 
 ```cpp runnable sum of vectors
 #include "headers.h"
-int main(){
-vector arr_v[3]{vector{1, 1}, vector{2, 2}, vector{3, 3}};
-std::cout << sum(arr_v, 3).to_string() << std::endl;
+int main() {
+    vector arr_v[3]{vector{1, 1}, vector{2, 2}, vector{3, 3}};
+    std::cout << sum(arr_v, 3, vector{0, 0}).to_string() << std::endl;
 }
 ```
+
+The explicit initial value `vector{0, 0}` means no default constructor is required.
 
 <!-- column -->
 

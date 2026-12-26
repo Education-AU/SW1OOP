@@ -12,7 +12,7 @@ One important operation is assigning the value of one object to another.
 
 `b` already exists, so `b = a` uses copy assignment. `c` is being created, so its initialization uses the copy constructor.
 
-We will see how to implement these operations shortly
+We will see how to implement these operations shortly.
 
 <!-- column -->
 

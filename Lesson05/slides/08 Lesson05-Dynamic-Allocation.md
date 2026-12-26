@@ -1,20 +1,18 @@
 ---
 title: Dynamic Allocation
-template: default
+template: two-column
 ---
 
-The heap (also sometimes called free memory or dynamic memory) is NOT automatic memory.
+Dynamic memory (heap memory) is different from automatic (stack) memory.
 
-Memory in this segment is requested by the running program. 
+A program requests heap memory at runtime when required size is not known at compile time, for example:
 
-When is this necessary?
-- User input is not known compile-time
-- File content is not known at compile time
-- Many IO interactions are unknown memory wise at compile time
-- Vector sizes not known at compile time.
+- user input determines size
+- file contents determine size
+- runtime I/O produces variable amounts of data
 
-One could make guesses about memory usage at  compile-time, but this is not a wise strategy as the word guess indicates.
+<!-- column -->
 
-It should be noted that many embedded systems do not have support for a heap. In this case “guess” strategies might be necessary.
+Without dynamic allocation, you must choose fixed-size buffers at compile time, which can waste memory or be too small.
 
-“guess” could be knowledge about max sizes of say arrays
+Some embedded systems avoid heap allocation, so fixed-capacity designs may be required.

@@ -1,5 +1,5 @@
 ---
-title: "Forward_iterator example"
+title: "Forward Iterator Example"
 template: two-column
 ---
 

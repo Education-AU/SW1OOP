@@ -7,8 +7,9 @@ template: two-column
 #include <iostream>
 struct Vector {
     Vector(int x, int y, int z) : x(x), y(y), z(z) {}
-    Vector(const Vector&){
-        std::cout << "Copy constructor called\n";}
+    Vector(const Vector& to_copy): x(to_copy.x), y(to_copy.y), z(to_copy.z) {
+        std::cout << "Copy constructor called\n";
+    }
     
     int x, y, z;
 };

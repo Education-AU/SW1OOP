@@ -5,21 +5,21 @@ cppHeaders:
   - assets/cpp-headers/headers.h
 ---
 
-Let’s assume we want to store shapes in a container
+Let’s assume we want to store polymorphic shapes in one container.
 
-Storing objects by value slices derived objects to their base part. A `std::vector` cannot hold references:
+Storing objects by value causes slicing, and `std::vector` cannot store references:
 
 
 ```cpp
-std::vector<shape> values;    // Derived objects are sliced to shape values.
+std::vector<shape> values;    // Slices derived objects to base shape values.
 std::vector<shape&> refs;     // Ill-formed: standard containers cannot hold references.
 ```
 
-Store pointers to preserve polymorphic behavior!
+So we store pointers to preserve polymorphism.
 
 <br>
 
-These pointers refer to stack objects; the container does not own them.
+In this version, the pointers point to stack objects, so the container is **non-owning**.
 <!-- column -->
 
 

@@ -1,5 +1,5 @@
 ---
-title: A Motivating example
+title: A motivating example
 template: two-column
 ---
 

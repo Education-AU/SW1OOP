@@ -13,7 +13,7 @@ We will look at different ways to implement the overload.
 
 <!-- column -->
 
-```cpp runnable addng complex numbers
+```cpp runnable adding complex numbers
 #include "headers.h"
 int main() {
     complex_number_no_operator z_1(2, 3);

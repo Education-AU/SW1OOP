@@ -3,11 +3,10 @@ title: Motivation
 template: default
 ---
 
-There still seems to be a lot of code that is just repeated and really does not do anything!
+There is still a lot of repeated code that adds little value.
 
-The cause of this is that we artificially must implement all the methods from Person on Customer and Employee again to
-contain nothing than forwarding!
+The reason is that we must re-implement many `Person` methods in both `Customer` and `Employee`, even though these methods only forward calls.
 
-So, what we are looking for is a mechanism where this artificial forwarding is not necessary.
+What we need is a mechanism that removes this artificial forwarding.
 
-This is precisely what inheritance offers.
+This is exactly what inheritance offers.

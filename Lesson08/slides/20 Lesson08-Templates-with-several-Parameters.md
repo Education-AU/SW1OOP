@@ -20,10 +20,9 @@ int main() {
     std::cout << add(1.98f, 2.0) << "\n";
     std::cout << add(1.98f, 211) << "\n";
 
-    std::string s = "Horse";
-    // This does not concatenate: the literal decays to const char* moved.
+    // "Horse" is a const char*, so add("Horse", '2') is pointer arithmetic, not string concatenation.
     // std::cout << add("Horse", '2') << "\n";
-    std::cout << add(s, '2') << "\n";
+    std::cout << add(std::string{"Horse"}, '2') << "\n";
     return 0;
 }
 ```

@@ -26,7 +26,7 @@ public:
             + "," + std::to_string(upper_left_y_) + ")";
     }
 private:
-    double upper_left_x_,upper_left_y_;
-    double height_,width_;
+    double upper_left_x_, upper_left_y_;
+    double height_, width_;
 };
 ```

@@ -1,5 +1,5 @@
 ---
-title: "Implement the overload as a free function."
+title: "Implement the overload as a free function"
 template: two-column
 cppHeaders:
   - assets/cpp-headers/headers.h
@@ -20,7 +20,7 @@ complex_number_1 operator+(
 
 <!-- column -->
 
-```cpp runnable addng complex numbers
+```cpp runnable adding complex numbers
 #include "headers.h"
 #include <iostream>
 int main() {

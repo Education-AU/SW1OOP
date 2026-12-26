@@ -14,13 +14,13 @@ void operator+(const complex_number& right) {
 }
 ```
 
-This is unusual: conventionally `+` returns a new value, while `+=` modifies the left operand.
+This is possible, but unusual: conventionally `+` returns a new value, while `+=` modifies the left operand.
 
-The `+=` is also an operator that can be overloaded, and is often implemented as a member function. We'll come back to this later.
+So if mutation of the left operand is the goal, `operator+=` is the more appropriate and idiomatic choice.
 
 <!-- column -->
 
-```cpp runnable addng complex numbers
+```cpp runnable adding complex numbers
 #include "headers.h"
 #include <iostream>
 int main() {

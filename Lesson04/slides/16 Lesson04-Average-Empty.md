@@ -22,6 +22,9 @@ int main(){
 
 <!-- column -->
 
-If `data` is empty, the divisor is zero. Integer division by zero is **undefined behavior**. And it might crash, or return a random value, or appear to work correctly. The program is not guaranteed to behave the same way each time it runs.
+If `data` is empty, the divisor is zero. Integer division by zero is **undefined behavior**.
+
+The program might crash, return a random value, or appear to work correctly.
+It is not guaranteed to behave the same way each time it runs.
 
 Returning `0` for an empty vector avoids that division, but cannot distinguish an error from a valid average of zero.

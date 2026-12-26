@@ -59,12 +59,11 @@ T getDefaultValue() {
     return T{};
 }
 template <class T>
-T sum(T* p, size_t size) {
-    T total = p[0];
-    for (size_t i = 1; i < size; ++i) {
-        total = total + p[i];
+T sum(const T* p, size_t size, T initial) {
+    for (size_t i = 0; i < size; ++i) {
+        initial = initial + p[i];
     }
-    return total;
+    return initial;
 }
 
 template <typename T>

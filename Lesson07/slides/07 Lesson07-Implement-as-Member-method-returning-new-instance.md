@@ -34,7 +34,7 @@ The left operand is the object on which `operator+` is called; the right operand
 
 The operator returns a **new** complex number. It does not change either operand, hence a `const` method.
 
-``` cpp runnable addng complex numbers
+``` cpp runnable adding complex numbers
 #include "headers.h"
 #include<iostream>
 int main() {    

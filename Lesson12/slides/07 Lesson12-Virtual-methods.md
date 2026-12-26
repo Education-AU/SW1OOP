@@ -3,11 +3,10 @@ title: "Virtual methods"
 template: default
 ---
 
-Now we have seen that pointers and references can point to and refer to derived class objects, but they can only invoke their own version of the methods. 
+We have seen that base-class pointers and references can refer to derived-class objects.
 
-The derived class methods are hidden from these types. And the derived class methods hide the base class methods.
+Without virtual dispatch, calling a same-signature method through a base-class type uses the base-class version.
 
+What we want instead is this: if both base and derived classes implement the same method signature, and the object is actually derived, the derived implementation should be called.
 
-What we would like is that if a reference of a base class is pointing to an object of a derived class and they both implement a method with same signature the method called is the one in the derived class.
-
-Or put another way the method called is the method of the object called upon.
+In short, the call should follow the object's runtime type, not just the reference or pointer type.

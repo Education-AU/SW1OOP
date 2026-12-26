@@ -3,7 +3,7 @@ title: "Template Functions"
 template: two-column
 ---
 
-Templates are blue-prints for functions (and later classes) that the compiler can use for generating specific typed functions(classes) from a type parameterized function(class).
+Templates are blueprints for functions (and later classes). The compiler uses them to generate concrete typed functions (or classes) from type-parameterized definitions.
 
 To get a better feel for this, let us first take a step back and look at function overloads:
 

@@ -4,7 +4,7 @@ template: two-column
 showFooter: false
 ---
 
-As mentioned, in many templates various operators are used and if this template is used on user defined types then what?
+As mentioned, many templates rely on operators. So what happens when such a template is used with user-defined types?
 
 The `max` template uses operator `>` 
 

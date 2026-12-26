@@ -1,5 +1,5 @@
 ---
-title: "Implement the overload as a free friend function."
+title: "Implement the overload as a free friend function"
 template: two-column
 showFooter: false
 ---

@@ -15,7 +15,7 @@ std::ostream& operator<<(std::ostream& os,const complex_number& complex) {
 Returning the stream by reference allows output operations to be chained.
 
 <!-- column -->
-0
+
 ```cpp runnable streaming complex numbers
 #include "headers.h"
 #include <iostream>

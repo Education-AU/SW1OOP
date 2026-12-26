@@ -28,6 +28,6 @@ public:
             + "," + std::to_string(point_2_y_) + ")";
     }
 private:
-    double point_1_x_,point_1_y_, point_2_x_, point_2_y_;
+    double point_1_x_, point_1_y_, point_2_x_, point_2_y_;
 };
 ```

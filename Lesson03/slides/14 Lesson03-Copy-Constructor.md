@@ -16,4 +16,4 @@ public:
 
 The conventional copy constructor takes a `const` reference so it can copy without recursively passing the source by value.
 
-As in the case of copy assignment the compiler will generate one if no appropriate copy constructor is provided.
+As with copy assignment, the compiler will generate one if no appropriate copy constructor is provided.
